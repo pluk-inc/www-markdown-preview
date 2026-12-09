@@ -13,7 +13,7 @@ interface Props {
 const {
   title = "Markdown Preview — Read .md files on your Mac",
   description = "A free Mac app that opens .md (Markdown) files as clean, readable documents. No setup, no account. Quick Look previews, document outline, open source.",
-  image = "/screenshots/hero@2x.png",
+  image = "/og.png",
   jsonLd,
 } = Astro.props;
 
@@ -40,12 +40,12 @@ const imageURL = new URL(image, Astro.site);
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:image" content={imageURL} />
-    <meta property="og:image:width" content="1216" />
-    <meta property="og:image:height" content="735" />
-    <meta property="og:image:alt" content="Markdown Preview rendering a README on a MacBook Pro" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Markdown Preview: Your .md files, finally readable. The app window shows a README as a clean document." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={imageURL} />
-    <meta name="twitter:image:alt" content="Markdown Preview rendering a README on a MacBook Pro" />
+    <meta name="twitter:image:alt" content="Markdown Preview: Your .md files, finally readable. The app window shows a README as a clean document." />
     <title>{title}</title>
 
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
