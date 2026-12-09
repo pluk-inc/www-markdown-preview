@@ -1,0 +1,82 @@
+<!doctype html>
+<!--
+  Source for the link preview image (public/og.png), 1200 × 630.
+  Uses the same tokens as src/styles/global.css and the hero in
+  src/pages/index.astro. Render with: pnpm og
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      :root {
+        --color-ink: #1d1d1f;
+        --color-fog: #f5f5f7;
+        --font-sf-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+      }
+      body {
+        position: relative;
+        background: var(--color-fog);
+        color: var(--color-ink);
+        font-family: var(--font-sf-display);
+        text-align: center;
+        -webkit-font-smoothing: antialiased;
+      }
+      .icon {
+        display: block;
+        width: 84px;
+        height: 84px;
+        margin: 46px auto 14px;
+        filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.18)) drop-shadow(0 3px 7px rgba(0, 0, 0, 0.1));
+      }
+      .eyebrow {
+        font-weight: 600;
+        font-size: 28px;
+        line-height: 1.125;
+        letter-spacing: 0.004em;
+      }
+      .title {
+        margin-top: 4px;
+        color: #000;
+        font-weight: 600;
+        font-size: 80px;
+        line-height: 1.05556;
+        letter-spacing: -0.012em;
+      }
+      .title span {
+        display: block;
+      }
+      /* The window screenshot has an opaque margin of about 6% around the
+         window shadow. The mask fades the top margin, so it cannot cover
+         the title. */
+      .window {
+        position: absolute;
+        left: 50%;
+        top: 373px;
+        width: 1060px;
+        transform: translateX(-50%);
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 4%);
+        mask-image: linear-gradient(to bottom, transparent 0, #000 4%);
+      }
+    </style>
+  </head>
+  <body>
+    <img class="icon" src="../../src/assets/app-icon.png" alt="" />
+    <p class="eyebrow">Markdown Preview</p>
+    <h1 class="title">
+      <span>Your .md files,</span>
+      <span>finally readable.</span>
+    </h1>
+    <img class="window" src="window.png" alt="" />
+  </body>
+</html>

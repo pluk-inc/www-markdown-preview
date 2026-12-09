@@ -17,7 +17,7 @@ Until these files exist, the components fall back to a quiet placeholder so the 
 
 The cleanest captures match what Apple ships on apple.com:
 
-1. **Hero shot** — open the app fullscreen on a 14" MacBook Pro (or 1440×900 logical / 2880×1800 retina). Capture the entire screen with `Cmd+Shift+3`. Keep the menu bar — the MacBook frame's notch overlaps it the same way it does on real hardware.
+1. **Hero shot** — open the app fullscreen on a 14" MacBook Pro (or 1440×900 logical / 2880×1800 retina). Capture the entire screen with `Cmd+Shift+3`. Keep the menu bar — the MacBook frame's notch overlaps it the same way it does on real hardware. Then run `pnpm hero path/to/capture.png` to put the capture into the MacBook frame (`public/mockups/macbook.png`) and write `hero@2x.png`.
 2. **Window shots (lower sections)** — capture *just the window* with `Cmd+Shift+4` then `Space` to select the window. macOS adds a soft drop shadow; you can disable it with `defaults write com.apple.screencapture disable-shadow -bool true; killall SystemUIServer` if you want the bare window (the AppWindow component adds its own shadow).
 
 ## Format

@@ -10,6 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "companies": "node scripts/fetch-companies.mjs",
+    "og": "swift scripts/og/render.swift",
+    "hero": "node scripts/hero/make-hero.mjs",
     "astro": "astro"
   },
   "dependencies": {
