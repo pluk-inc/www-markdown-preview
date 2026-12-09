@@ -19,21 +19,24 @@ import broadcom from "../logos/broadcom.svg?raw";
 import bytedance from "../logos/bytedance.svg?raw";
 import cloudflare from "../logos/cloudflare.svg?raw";
 import cursor from "../logos/cursor.svg?raw";
+import cisco from "../logos/cisco.svg?raw";
+import dell from "../logos/dell.svg?raw";
 import docker from "../logos/docker.svg?raw";
 import github from "../logos/github.svg?raw";
 import google from "../logos/google.svg?raw";
 import huawei from "../logos/huawei.svg?raw";
 import ibm from "../logos/ibm.svg?raw";
 import instacart from "../logos/instacart.svg?raw";
+import jetbrains from "../logos/jetbrains.svg?raw";
 import meta from "../logos/meta.svg?raw";
 import microsoft from "../logos/microsoft.svg?raw";
 import notion from "../logos/notion.svg?raw";
 import nvidia from "../logos/nvidia.svg?raw";
 import reddit from "../logos/reddit.svg?raw";
 import roblox from "../logos/roblox.svg?raw";
+import sentry from "../logos/sentry.svg?raw";
 import shopify from "../logos/shopify.svg?raw";
 import slack from "../logos/slack.svg?raw";
-import spotify from "../logos/spotify.svg?raw";
 import twilio from "../logos/twilio.svg?raw";
 import vercel from "../logos/vercel.svg?raw";
 import visa from "../logos/visa.svg?raw";
@@ -44,7 +47,7 @@ import data from "../data/companies.json";
 // Deliberately static so nobody has to keep an exact figure in sync. Bump it
 // when the repo comfortably clears the next round number — it should always sit
 // below the real star count, never above it.
-const STAR_CLAIM = "2,500+";
+const STAR_CLAIM = "3,000+";
 
 // Round down so the headline claim always trails the data, even as stars come
 // in between regenerations of companies.json. Universities are counted on the
@@ -65,7 +68,7 @@ const paths = (name: string, svg: string) => {
  * squeezed into a 24px box it reads as a smudge, so those show as text only.
  */
 const companies = [
-    { name: "Imperial College London" },
+    { name: "Stanford", dataName: "Stanford University" },
     { name: "Harvard", dataName: "Harvard University" },
     // Not in the stargazer data — see MANUAL in scripts/fetch-companies.mjs.
     // Same for GitHub and Rakuten below.
@@ -82,13 +85,15 @@ const companies = [
     { name: "Cursor", svg: cursor },
     { name: "Samsung" },
     { name: "ByteDance", svg: bytedance },
-    { name: "Spotify", svg: spotify },
+    { name: "Adobe" },
     { name: "Alibaba", svg: alibaba },
     { name: "Xiaomi", svg: xiaomi },
     { name: "Huawei", svg: huawei },
     { name: "Shopify", svg: shopify },
     { name: "IBM", svg: ibm },
     { name: "Docker", svg: docker },
+    { name: "JetBrains", svg: jetbrains },
+    { name: "Sentry", svg: sentry },
     { name: "Twilio", svg: twilio },
     { name: "Arm" },
     { name: "Reddit", svg: reddit },
@@ -99,6 +104,8 @@ const companies = [
     { name: "Roblox", svg: roblox },
     { name: "Zillow", svg: zillow },
     { name: "Broadcom", svg: broadcom },
+    { name: "Dell", svg: dell },
+    { name: "Cisco", svg: cisco, dataName: "Cisco Systems" },
     { name: "Booking.com" },
     { name: "Rakuten" },
     { name: "Oracle" },

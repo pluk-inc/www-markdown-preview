@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-10-23",
-  "stars": 2632,
-  "stargazersWithEmployer": 672,
+  "generatedAt": "2026-12-09",
+  "stars": 3038,
+  "stargazersWithEmployer": 793,
   "companies": [
     {
       "name": "Mindvalley",
-      "count": 10,
+      "count": 7,
       "verified": true
     },
     {
@@ -14,28 +14,23 @@
       "verified": true
     },
     {
+      "name": "Alibaba",
+      "count": 4,
+      "verified": true
+    },
+    {
       "name": "ByteDance",
+      "count": 4,
+      "verified": true
+    },
+    {
+      "name": "Google",
       "count": 4,
       "verified": true
     },
     {
       "name": "Tencent",
       "count": 4,
-      "verified": true
-    },
-    {
-      "name": "Alibaba",
-      "count": 3,
-      "verified": true
-    },
-    {
-      "name": "Google",
-      "count": 3,
-      "verified": true
-    },
-    {
-      "name": "IBM",
-      "count": 3,
       "verified": true
     },
     {
@@ -46,6 +41,11 @@
     {
       "name": "NVIDIA",
       "count": 3,
+      "verified": true
+    },
+    {
+      "name": "Adobe",
+      "count": 2,
       "verified": true
     },
     {
@@ -64,7 +64,17 @@
       "verified": true
     },
     {
+      "name": "IBM",
+      "count": 2,
+      "verified": true
+    },
+    {
       "name": "Instacart",
+      "count": 2,
+      "verified": true
+    },
+    {
+      "name": "Lightricks",
       "count": 2,
       "verified": true
     },
@@ -94,6 +104,16 @@
       "verified": true
     },
     {
+      "name": "TikTok",
+      "count": 2,
+      "verified": true
+    },
+    {
+      "name": "TUM",
+      "count": 2,
+      "verified": true
+    },
+    {
       "name": "[SPAWN] Audio",
       "count": 1,
       "verified": false
@@ -104,9 +124,9 @@
       "verified": true
     },
     {
-      "name": "Activinnov",
+      "name": "A Better Meal",
       "count": 1,
-      "verified": true
+      "verified": false
     },
     {
       "name": "Adaptyteam",
@@ -122,6 +142,11 @@
       "name": "Afrivelle",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Ageneer",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Agentbridges-Ai",
@@ -142,6 +167,11 @@
       "name": "Agorapulse",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "AI Supply Guy",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "AiKit",
@@ -179,6 +209,16 @@
       "verified": true
     },
     {
+      "name": "Alpenite",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Altaire Limited",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Altman Software Design",
       "count": 1,
       "verified": false
@@ -187,6 +227,11 @@
       "name": "Amanotes",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Amforc AG",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Anaphase-Helix",
@@ -209,6 +254,11 @@
       "verified": true
     },
     {
+      "name": "Antigma Labs",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Anything",
       "count": 1,
       "verified": false
@@ -224,7 +274,17 @@
       "verified": false
     },
     {
+      "name": "APLITOP",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "App-Learning",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "AppCornerHQ",
       "count": 1,
       "verified": true
     },
@@ -232,6 +292,11 @@
       "name": "Appcropolis",
       "count": 1,
       "verified": false
+    },
+    {
+      "name": "Append-Dev",
+      "count": 1,
+      "verified": true
     },
     {
       "name": "Apple",
@@ -245,6 +310,16 @@
     },
     {
       "name": "Arcademyinc",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Arco-Educacao",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Aredotna",
       "count": 1,
       "verified": true
     },
@@ -289,6 +364,11 @@
       "verified": true
     },
     {
+      "name": "Awedstudio",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Axon",
       "count": 1,
       "verified": false
@@ -297,6 +377,11 @@
       "name": "Baidu",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Barca",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Bayer",
@@ -424,7 +509,7 @@
       "verified": false
     },
     {
-      "name": "C6bank.Com.Br",
+      "name": "C6 Bank",
       "count": 1,
       "verified": false
     },
@@ -437,6 +522,11 @@
       "name": "Cake Labs",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Capitole Consulting",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Cash App",
@@ -459,12 +549,42 @@
       "verified": false
     },
     {
+      "name": "CGS",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Chainargos",
       "count": 1,
       "verified": true
     },
     {
+      "name": "Chaliidesigns",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Cirrantic",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "Cisco Systems",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "CITIC Bank",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Citymapper",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "ClassApp",
       "count": 1,
       "verified": true
     },
@@ -504,6 +624,11 @@
       "verified": true
     },
     {
+      "name": "Code2Business",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "CodeClimate",
       "count": 1,
       "verified": true
@@ -517,6 +642,16 @@
       "name": "Comcast",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Commerlin",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Complexible",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Conduitxyz",
@@ -545,6 +680,11 @@
     },
     {
       "name": "CPIprint",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "CQ Inversiones",
       "count": 1,
       "verified": false
     },
@@ -609,6 +749,16 @@
       "verified": false
     },
     {
+      "name": "Dell",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Dell Technologies",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "DelphiOneGit",
       "count": 1,
       "verified": true
@@ -627,6 +777,11 @@
       "name": "Descope",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Dev",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Devosoft",
@@ -664,6 +819,11 @@
       "verified": false
     },
     {
+      "name": "Dobbs Farms",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Doceree",
       "count": 1,
       "verified": true
@@ -677,6 +837,11 @@
       "name": "DORAN",
       "count": 1,
       "verified": false
+    },
+    {
+      "name": "Dream3d-Ai",
+      "count": 1,
+      "verified": true
     },
     {
       "name": "Drishtilabs",
@@ -709,7 +874,7 @@
       "verified": true
     },
     {
-      "name": "Ecwid",
+      "name": "Eblasoft",
       "count": 1,
       "verified": true
     },
@@ -769,7 +934,17 @@
       "verified": true
     },
     {
+      "name": "Epiclogcoop",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Evolution-Gaming",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Experian",
       "count": 1,
       "verified": true
     },
@@ -814,6 +989,11 @@
       "verified": false
     },
     {
+      "name": "Floware",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Flowbase",
       "count": 1,
       "verified": true
@@ -824,12 +1004,27 @@
       "verified": true
     },
     {
+      "name": "Fractile-Ai",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "FrogdreamStudios",
       "count": 1,
       "verified": true
     },
     {
       "name": "Fruxz",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "FTG",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Funke Digital",
       "count": 1,
       "verified": false
     },
@@ -852,6 +1047,11 @@
       "name": "Geminilabs",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Genea",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Gentle-Art-Technologies",
@@ -880,6 +1080,11 @@
       "verified": true
     },
     {
+      "name": "Glovo",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Gnoswap-Labs",
       "count": 1,
       "verified": true
@@ -893,6 +1098,11 @@
       "name": "GoldenFoxGames",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "GolemLabs.ai",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Gotomedia",
@@ -910,7 +1120,27 @@
       "verified": true
     },
     {
+      "name": "Graphy-Engineering",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Graphyapp",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Gridaco",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Growth Operations Firm",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "GS Lab",
       "count": 1,
       "verified": true
     },
@@ -918,16 +1148,6 @@
       "name": "Guion FZE",
       "count": 1,
       "verified": false
-    },
-    {
-      "name": "Gxmzuai",
-      "count": 1,
-      "verified": true
-    },
-    {
-      "name": "Gxsdzy",
-      "count": 1,
-      "verified": true
     },
     {
       "name": "Halalbooking",
@@ -938,6 +1158,16 @@
       "name": "Halo Analitica",
       "count": 1,
       "verified": false
+    },
+    {
+      "name": "Handyday",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "HCC-data-sciences-pub",
+      "count": 1,
+      "verified": true
     },
     {
       "name": "Health at Home",
@@ -955,7 +1185,7 @@
       "verified": true
     },
     {
-      "name": "hiyoriOS",
+      "name": "Hongik Univ",
       "count": 1,
       "verified": true
     },
@@ -971,6 +1201,11 @@
     },
     {
       "name": "Hurtigruten",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Hypera Pharma",
       "count": 1,
       "verified": true
     },
@@ -995,17 +1230,27 @@
       "verified": false
     },
     {
+      "name": "Ideate",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "IFPEN",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Iftechio",
       "count": 1,
       "verified": true
     },
     {
-      "name": "Iguanesolutions",
+      "name": "Ikd9684",
       "count": 1,
-      "verified": true
+      "verified": false
     },
     {
-      "name": "Ikd9684",
+      "name": "Imaji Media Creative",
       "count": 1,
       "verified": false
     },
@@ -1035,6 +1280,11 @@
       "verified": true
     },
     {
+      "name": "Inflection-Engineering",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Infoguard AG",
       "count": 1,
       "verified": true
@@ -1046,6 +1296,11 @@
     },
     {
       "name": "Innovest Portfolio Solutions",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "InRealLife Tech",
       "count": 1,
       "verified": false
     },
@@ -1090,6 +1345,21 @@
       "verified": true
     },
     {
+      "name": "JetBrains",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "JetStyle",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "JGB Solutions",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Joinmassive",
       "count": 1,
       "verified": true
@@ -1125,11 +1395,6 @@
       "verified": false
     },
     {
-      "name": "KI & Software Potsdam",
-      "count": 1,
-      "verified": false
-    },
-    {
       "name": "KIKA",
       "count": 1,
       "verified": false
@@ -1156,6 +1421,11 @@
     },
     {
       "name": "Klu-Ai",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "KM Digital",
       "count": 1,
       "verified": true
     },
@@ -1191,6 +1461,11 @@
     },
     {
       "name": "Kucedr",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Kvikshop",
       "count": 1,
       "verified": true
     },
@@ -1285,6 +1560,11 @@
       "verified": true
     },
     {
+      "name": "Looscid",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Loyal-Labs",
       "count": 1,
       "verified": true
@@ -1300,7 +1580,12 @@
       "verified": false
     },
     {
-      "name": "Makinda-Jackson",
+      "name": "Luxembourg House of Cybersecurity",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "MaaT Tech",
       "count": 1,
       "verified": true
     },
@@ -1360,6 +1645,11 @@
       "verified": false
     },
     {
+      "name": "Mezzaii",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "MgxIO",
       "count": 1,
       "verified": true
@@ -1378,6 +1668,11 @@
       "name": "Milestone.pt",
       "count": 1,
       "verified": false
+    },
+    {
+      "name": "Mindvalley-Ai",
+      "count": 1,
+      "verified": true
     },
     {
       "name": "MintySites",
@@ -1440,7 +1735,17 @@
       "verified": true
     },
     {
+      "name": "mthdOS",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Mvstgmbh",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "N-highschool",
       "count": 1,
       "verified": true
     },
@@ -1460,11 +1765,6 @@
       "verified": true
     },
     {
-      "name": "Namidaco",
-      "count": 1,
-      "verified": true
-    },
-    {
       "name": "Narga",
       "count": 1,
       "verified": false
@@ -1475,12 +1775,37 @@
       "verified": true
     },
     {
+      "name": "NASA Kennedy Space Center",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "NAVER Cloud",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Netlight",
       "count": 1,
       "verified": true
     },
     {
       "name": "Netra Studio",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "Netwrix",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "NewsCred",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "NextMind",
       "count": 1,
       "verified": false
     },
@@ -1500,11 +1825,6 @@
       "verified": true
     },
     {
-      "name": "Njxzc",
-      "count": 1,
-      "verified": true
-    },
-    {
       "name": "Northern Labs",
       "count": 1,
       "verified": true
@@ -1515,14 +1835,34 @@
       "verified": true
     },
     {
+      "name": "NSW Department of Education",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Nualogic",
       "count": 1,
       "verified": false
     },
     {
+      "name": "Nubank",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Nus-Se",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Obiexhq",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Oboro",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Octiplex",
@@ -1540,7 +1880,17 @@
       "verified": true
     },
     {
+      "name": "Olaisaac",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Onbloc",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "One-Clip",
       "count": 1,
       "verified": true
     },
@@ -1590,9 +1940,24 @@
       "verified": true
     },
     {
+      "name": "OXIDE Corporation",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "PacificBiosciences",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "PAR Retail",
       "count": 1,
       "verified": false
+    },
+    {
+      "name": "Parallels",
+      "count": 1,
+      "verified": true
     },
     {
       "name": "Paramount",
@@ -1645,6 +2010,11 @@
       "verified": true
     },
     {
+      "name": "Planningcenter",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "PlayHQ",
       "count": 1,
       "verified": true
@@ -1655,19 +2025,14 @@
       "verified": false
     },
     {
+      "name": "Pluk-Inc",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "PocketHealth",
       "count": 1,
       "verified": true
-    },
-    {
-      "name": "Poetic-Justice",
-      "count": 1,
-      "verified": true
-    },
-    {
-      "name": "Polimec Foundation",
-      "count": 1,
-      "verified": false
     },
     {
       "name": "PolkadotEducation",
@@ -1730,12 +2095,37 @@
       "verified": false
     },
     {
+      "name": "Projonmosoft",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Prometis Lab",
       "count": 1,
       "verified": false
     },
     {
+      "name": "ProSiebenSat.1",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "ProxymanApp",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Prusa Research",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "PT Mikrotek Zemiro Indonesia",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "PXL",
       "count": 1,
       "verified": false
     },
@@ -1786,6 +2176,11 @@
       "verified": false
     },
     {
+      "name": "Red Hat",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Reddit",
       "count": 1,
       "verified": true
@@ -1831,11 +2226,6 @@
       "verified": false
     },
     {
-      "name": "Rokid",
-      "count": 1,
-      "verified": true
-    },
-    {
       "name": "Rooms To Go",
       "count": 1,
       "verified": false
@@ -1851,7 +2241,17 @@
       "verified": true
     },
     {
+      "name": "Runware",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "S-Network",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "SafetyInc",
       "count": 1,
       "verified": false
     },
@@ -1926,6 +2326,11 @@
       "verified": true
     },
     {
+      "name": "Sentry",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Sergas",
       "count": 1,
       "verified": false
@@ -1961,12 +2366,7 @@
       "verified": false
     },
     {
-      "name": "Silverlake Axis",
-      "count": 1,
-      "verified": false
-    },
-    {
-      "name": "Singularquest",
+      "name": "Sii-System",
       "count": 1,
       "verified": true
     },
@@ -2012,6 +2412,16 @@
     },
     {
       "name": "Slightly-Techie",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Slinx",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "Smart code",
       "count": 1,
       "verified": true
     },
@@ -2071,12 +2481,12 @@
       "verified": true
     },
     {
-      "name": "SpaceXSI",
+      "name": "Sowly.ai",
       "count": 1,
-      "verified": true
+      "verified": false
     },
     {
-      "name": "Spotify",
+      "name": "SpaceXSI",
       "count": 1,
       "verified": true
     },
@@ -2091,7 +2501,17 @@
       "verified": true
     },
     {
+      "name": "Squio.nl",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Startupenko",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "Steadhand Labs",
       "count": 1,
       "verified": false
     },
@@ -2141,6 +2561,11 @@
       "verified": true
     },
     {
+      "name": "Tarneit Senior Collage",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Taskey",
       "count": 1,
       "verified": true
@@ -2156,17 +2581,22 @@
       "verified": false
     },
     {
+      "name": "TeamStorm",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Techforb",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "Tekalib",
       "count": 1,
       "verified": true
     },
     {
       "name": "Tellus",
-      "count": 1,
-      "verified": false
-    },
-    {
-      "name": "Telop",
       "count": 1,
       "verified": false
     },
@@ -2196,12 +2626,27 @@
       "verified": true
     },
     {
+      "name": "The Magician's Code",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "The NetCircle",
       "count": 1,
       "verified": true
     },
     {
       "name": "The Xsf Collective",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "Theexperiencecompany",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Theiamania",
       "count": 1,
       "verified": false
     },
@@ -2231,11 +2676,6 @@
       "verified": false
     },
     {
-      "name": "TikTok",
-      "count": 1,
-      "verified": true
-    },
-    {
       "name": "Toha-H",
       "count": 1,
       "verified": false
@@ -2244,6 +2684,11 @@
       "name": "Tokopedia",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Touch of Life Technologies",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Treatmyocd",
@@ -2257,6 +2702,11 @@
     },
     {
       "name": "Triumph-Tech",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Tty",
       "count": 1,
       "verified": true
     },
@@ -2291,6 +2741,16 @@
       "verified": true
     },
     {
+      "name": "UNIST",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "UPMC Hillman Cancer Center",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "US-Bangla Airlines",
       "count": 1,
       "verified": false
@@ -2299,6 +2759,11 @@
       "name": "Uzinfocom-Org",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "V-Loc",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Vault-Innovation",
@@ -2324,6 +2789,11 @@
       "name": "Vibe.co",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "VibeCode.org",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Videocom.Com",
@@ -2401,6 +2871,11 @@
       "verified": false
     },
     {
+      "name": "Webstar Csoport Kft",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "WecoAI",
       "count": 1,
       "verified": true
@@ -2426,6 +2901,11 @@
       "verified": false
     },
     {
+      "name": "Westfalia Technologies",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "WhatIfRepo",
       "count": 1,
       "verified": true
@@ -2439,6 +2919,11 @@
       "name": "Wind Telecom",
       "count": 1,
       "verified": false
+    },
+    {
+      "name": "WiseTechGlobal",
+      "count": 1,
+      "verified": true
     },
     {
       "name": "Wisetime.Com",
@@ -2501,24 +2986,34 @@
       "verified": true
     },
     {
-      "name": "Yonical",
-      "count": 1,
-      "verified": true
-    },
-    {
       "name": "YZU",
       "count": 1,
       "verified": true
     },
     {
-      "name": "Z.ai",
+      "name": "ZEISS",
       "count": 1,
-      "verified": false
+      "verified": true
     },
     {
       "name": "ZenGo-X",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "Zero-One-Group",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Zharta",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "Zig Software France",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "Zillow",
@@ -2534,6 +3029,16 @@
       "name": "Zone24x7",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "ZZZ* Research",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "奇绩创坛 MiraclePlus",
+      "count": 1,
+      "verified": false
     }
   ],
   "schools": [
@@ -2563,9 +3068,9 @@
       "verified": true
     },
     {
-      "name": "Nanjing University of Posts and Telecommunications (NJUPT)",
+      "name": "national university of Singapore",
       "count": 2,
-      "verified": false
+      "verified": true
     },
     {
       "name": "Peking University",
@@ -2574,6 +3079,11 @@
     },
     {
       "name": "University of Electronic Science and Technology of China",
+      "count": 2,
+      "verified": false
+    },
+    {
+      "name": "University of Virginia",
       "count": 2,
       "verified": false
     },
@@ -2623,11 +3133,6 @@
       "verified": false
     },
     {
-      "name": "DaLian university of technology",
-      "count": 1,
-      "verified": false
-    },
-    {
       "name": "Data-Literacy-Academy",
       "count": 1,
       "verified": true
@@ -2641,11 +3146,6 @@
       "name": "Epitech Nantes",
       "count": 1,
       "verified": false
-    },
-    {
-      "name": "Fraunhofer FOKUS",
-      "count": 1,
-      "verified": true
     },
     {
       "name": "Harvard Medical School",
@@ -2666,11 +3166,6 @@
       "name": "HQU",
       "count": 1,
       "verified": false
-    },
-    {
-      "name": "Imperial College London",
-      "count": 1,
-      "verified": true
     },
     {
       "name": "Indian Institute of Science (IISc)",
@@ -2733,12 +3228,12 @@
       "verified": true
     },
     {
-      "name": "N-HighScool",
+      "name": "Nanjing University of Information Science & Technology",
       "count": 1,
       "verified": false
     },
     {
-      "name": "Nanjing University of Information Science & Technology",
+      "name": "Nanjing University of Posts and Telecommunications (NJUPT)",
       "count": 1,
       "verified": false
     },
@@ -2746,6 +3241,16 @@
       "name": "Nanyang Technological University (NTU)",
       "count": 1,
       "verified": false
+    },
+    {
+      "name": "National Central University",
+      "count": 1,
+      "verified": true
+    },
+    {
+      "name": "National Taiwan University",
+      "count": 1,
+      "verified": true
     },
     {
       "name": "National Taiwan University of Science and Technology Student",
@@ -2758,12 +3263,12 @@
       "verified": false
     },
     {
-      "name": "National University of Singapore",
+      "name": "NIT Ibaraki College",
       "count": 1,
-      "verified": true
+      "verified": false
     },
     {
-      "name": "NIT Ibaraki College",
+      "name": "Paderborn University",
       "count": 1,
       "verified": false
     },
@@ -2771,6 +3276,11 @@
       "name": "PolyU",
       "count": 1,
       "verified": false
+    },
+    {
+      "name": "Purdue University",
+      "count": 1,
+      "verified": true
     },
     {
       "name": "RationAI research group, Masaryk University",
@@ -2798,6 +3308,11 @@
       "verified": false
     },
     {
+      "name": "School of Basic Medical Sciences, Peking University",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "SDU",
       "count": 1,
       "verified": true
@@ -2806,11 +3321,6 @@
       "name": "Shanghai Jiao Tong University",
       "count": 1,
       "verified": true
-    },
-    {
-      "name": "Shanghai Jiao Tong University, SJTU",
-      "count": 1,
-      "verified": false
     },
     {
       "name": "Shanghai Ocean University",
@@ -2823,6 +3333,11 @@
       "verified": false
     },
     {
+      "name": "Sichuan University",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "SNU CSE",
       "count": 1,
       "verified": true
@@ -2833,14 +3348,19 @@
       "verified": true
     },
     {
+      "name": "Southeast University, China",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "Southwest University",
       "count": 1,
       "verified": true
     },
     {
-      "name": "Sup Galilée",
+      "name": "Stanford University",
       "count": 1,
-      "verified": false
+      "verified": true
     },
     {
       "name": "Tarrant County College",
@@ -2863,6 +3383,11 @@
       "verified": false
     },
     {
+      "name": "The Pennsylvania State University",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "The University of Hong Kong",
       "count": 1,
       "verified": true
@@ -2874,6 +3399,11 @@
     },
     {
       "name": "The University of New South Wales",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "The University of Texas at Austin",
       "count": 1,
       "verified": false
     },
@@ -2893,7 +3423,7 @@
       "verified": true
     },
     {
-      "name": "UFG",
+      "name": "Universidad Estatal a Distancia",
       "count": 1,
       "verified": false
     },
@@ -2928,6 +3458,11 @@
       "verified": true
     },
     {
+      "name": "University of Freiburg",
+      "count": 1,
+      "verified": false
+    },
+    {
       "name": "University of Michigan",
       "count": 1,
       "verified": true
@@ -2938,9 +3473,19 @@
       "verified": true
     },
     {
+      "name": "University of Nottingham",
+      "count": 1,
+      "verified": true
+    },
+    {
       "name": "University of Science and Technology of China",
       "count": 1,
       "verified": true
+    },
+    {
+      "name": "University of Sydney, Swinburne University of Technology",
+      "count": 1,
+      "verified": false
     },
     {
       "name": "University of Tsukuba",
@@ -2949,6 +3494,11 @@
     },
     {
       "name": "USTC",
+      "count": 1,
+      "verified": false
+    },
+    {
+      "name": "Washington State University College of Nursing",
       "count": 1,
       "verified": false
     },
