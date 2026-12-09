@@ -55,4 +55,6 @@ jobs:
             # Keep the keys in the order of en.json. The default is A to Z, which
             # rewrites every file and hides the real text changes in the diff.
             export_sort: first_added
+            # Write "</strong>", not "<\/strong>".
+            json_unescaped_slashes: true
             replace_breaks: false
