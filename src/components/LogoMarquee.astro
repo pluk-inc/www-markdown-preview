@@ -43,6 +43,14 @@ import visa from "../logos/visa.svg?raw";
 import xiaomi from "../logos/xiaomi.svg?raw";
 import zillow from "../logos/zillow.svg?raw";
 import data from "../data/companies.json";
+import { localePath, useTranslations, type Locale } from "../i18n";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
 
 // Deliberately static so nobody has to keep an exact figure in sync. Bump it
 // when the repo comfortably clears the next round number — it should always sit
@@ -152,7 +160,7 @@ const track = [...logos, ...logos];
             id="trusted-by-title"
             class="trusted-title text-[var(--color-graphite)]"
         >
-            Trusted by teams at {roundedCompanies}+ companies
+            {t("trusted.title", { count: roundedCompanies })}
         </h2>
     </div>
 
@@ -185,8 +193,8 @@ const track = [...logos, ...logos];
     <p
         class="mx-auto max-w-[1200px] px-6 mt-12 sm:mt-14 pb-24 sm:pb-[104px] t-caption text-center text-[var(--color-graphite)]"
     >
-        {STAR_CLAIM} stars on GitHub ·{" "}
-        <a href="/companies" class="link">See the full list</a>
+        {t("trusted.stars", { stars: STAR_CLAIM })} ·{" "}
+        <a href={localePath(locale, "/companies")} class="link">{t("trusted.fullList")}</a>
     </p>
 </section>
 

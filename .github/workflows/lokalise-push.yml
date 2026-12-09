@@ -1,0 +1,42 @@
+# Sends the English source text to Lokalise whenever it changes on main, so
+# translators always work from the current wording.
+#
+# Does nothing until the repository has both:
+#   - variable LOKALISE_PROJECT_ID
+#   - secret   LOKALISE_API_TOKEN  (a read/write token)
+# See "Translations" in README.md.
+name: Lokalise push
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - src/i18n/locales/en.json
+  workflow_dispatch:
+
+# The action marks what it has uploaded with a git tag.
+permissions:
+  contents: write
+
+concurrency:
+  group: lokalise-push
+  cancel-in-progress: false
+
+jobs:
+  push:
+    if: vars.LOKALISE_PROJECT_ID != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Upload en.json to Lokalise
+        uses: lokalise/lokalise-push-action@v5.7.0
+        with:
+          api_token: ${{ secrets.LOKALISE_API_TOKEN }}
+          project_id: ${{ vars.LOKALISE_PROJECT_ID }}
+          base_lang: en
+          translations_path: src/i18n/locales
+          file_ext: json
+          flat_naming: true

@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "title": "Markdown Preview — 在 Mac 上輕鬆閱讀 .md 檔案",
+    "description": "免費的 Mac App，把 .md（Markdown）檔案變成乾淨好讀的文件。免設定、免註冊帳號。支援「快速查看」預覽與文件大綱，並且開放原始碼。",
+    "imageAlt": "Markdown Preview 在 MacBook Pro 上顯示一份 README 文件",
+    "appDescription": "免費的 Mac App，把 .md（Markdown）檔案變成乾淨好讀的文件。支援「快速查看」預覽、文件大綱，並可一鍵交給你慣用的編輯器打開。",
+    "appIconLabel": "Markdown Preview App 圖像"
+  },
+  "nav": {
+    "features": "功能",
+    "support": "贊助",
+    "download": "下載",
+    "language": "語言"
+  },
+  "hero": {
+    "titleLine1": "你的 .md 檔案，",
+    "titleLine2": "終於看得懂了。",
+    "sub": "免費的 Mac App，把原始的 Markdown 檔案變成真正讀得下去的乾淨文件。免設定、免註冊帳號，打開檔案就能讀。"
+  },
+  "trusted": {
+    "title": "超過 {count} 家公司的團隊都在使用",
+    "stars": "GitHub 上有 {stars} 顆星",
+    "fullList": "查看完整名單"
+  },
+  "beforeAfter": {
+    "titleLine1": "打開 .md 檔案時，",
+    "titleLine2": "是不是看過這種畫面？",
+    "intro": "筆記、說明文件，還有 AI 工具寫出來的幾乎所有內容，都是 Markdown 格式，也就是夾雜著 <mono>#</mono> 和 <mono>**</mono> 符號的純文字。同一個檔案，讀起來卻完全是兩回事。",
+    "beforeCaption": "<strong>使用前</strong> — Mac 原本顯示的樣子",
+    "afterCaption": "<strong>使用後</strong> — 同一個檔案在 Markdown Preview 裡的樣子",
+    "sample": {
+      "title": "上線計畫",
+      "intro": "在 <strong>8 月 15 日</strong>上線前需要完成的所有事項。",
+      "subheading": "本週",
+      "item1": "完成定價頁面",
+      "item2": "寄出上線公告信",
+      "item3": "向客服團隊說明",
+      "quote": "週五為業務團隊進行示範。"
+    }
+  },
+  "features": {
+    "titleLine1": "設計得讓你忘了它的存在。",
+    "titleLine2": "用起來就像 Mac 內建的一樣。",
+    "previous": "上一個",
+    "next": "下一個",
+    "native": {
+      "lead": "原生般的體驗。",
+      "body": "專為 Mac 設計，質感就像系統內建的 App。瞬間開啟，不需要帳號，也不需要設定，你熟悉的每個快速鍵都能照常使用。裝好一次，就可以忘了它的存在。",
+      "alt": "Markdown Preview 在 macOS 上以原生方式顯示 Markdown 文件"
+    },
+    "outline": {
+      "lead": "馬上找到位置。",
+      "body": "每個標題都會變成可點選的目錄。點一下就能跳到各個段落，也可以照常捲動，目前所在的標題會跟著你一路往下。",
+      "alt": "Markdown Preview 的文件大綱側邊欄，把每個標題列成可點選的清單"
+    },
+    "quickLook": {
+      "lead": "按一下空白鍵就好。",
+      "body": "在 Finder 裡選取任何 <mono>.md</mono> 檔案，內建的「快速查看」延伸功能就會直接顯示排版好的文件。Spotlight 預覽也使用同一套顯示方式。",
+      "alt": "在 Finder 中以「快速查看」預覽 Markdown 檔案"
+    },
+    "openWith": {
+      "lead": "想編輯時再編輯。",
+      "body": "想動筆的時候，Markdown Preview 會把檔案交給你選擇的編輯器，例如 VS Code、Cursor、Zed、Sublime，或其他支援 Markdown 的 App。選單會記住你上次的選擇。",
+      "alt": "「打開檔案的應用程式」選單，列出 Typora、Xcode、Cursor、Zed、文字編輯與 Numbers 等 Markdown 編輯器"
+    }
+  },
+  "faq": {
+    "title": "安裝前的常見問題。",
+    "whatIsMd": {
+      "q": "什麼是 .md 檔案？",
+      "a": ".md 是 Markdown 的縮寫，是一種用純文字撰寫文件的方式。筆記、專案文件、README 檔案，還有 ChatGPT、Claude 這類 AI 工具產生的大部分內容，都是用這種格式。用一般的文字編輯器打開時，它看起來像程式碼，到處都是 # 和 ** 符號。用 Markdown Preview 打開，讀起來就是一份排版正常的文件。"
+    },
+    "whatFor": {
+      "q": "Markdown Preview 是做什麼用的？",
+      "a": "它把 .md 檔案變成乾淨好讀的文件。按兩下檔案，你看到的是正常的標題、列表和表格，而不是原始文字。想修改內容時，按一下就能把檔案交給你喜歡的編輯器。"
+    },
+    "technical": {
+      "q": "需要懂技術才能用嗎？",
+      "a": "不需要。下載後拖進「應用程式」檔案夾，再按兩下任何 .md 檔案就可以了。不用做任何設定，也不用註冊帳號。"
+    },
+    "finder": {
+      "q": "可以在 Finder 裡預覽嗎？",
+      "a": "可以。在 Finder 裡選取任何 .md 檔案，按一下空白鍵，排版好的文件就會立刻出現，不需要打開任何 App。"
+    },
+    "different": {
+      "q": "它和 Typora、Marked 有什麼不同？",
+      "a": "那些是用來撰寫 Markdown 的編輯器。Markdown Preview 專注在閱讀：瞬間開啟檔案、直接在 Finder 裡預覽，想寫東西時再交給你的編輯器。它可以和 VS Code、Cursor、Zed，或任何你已經在用的 App 搭配使用。"
+    },
+    "free": {
+      "q": "它是免費的嗎？",
+      "a": "是的。它免費而且開放原始碼（MIT 授權），沒有廣告，也沒有付費版本。如果它對你有幫助，歡迎小額贊助，但完全不強求；你的贊助能讓它繼續免費提供給所有人。"
+    }
+  },
+  "closing": {
+    "titleLine1": "免費。開放原始碼。",
+    "titleLine2": "為 Mac 打造。",
+    "download": "下載 macOS 版",
+    "github": "在 GitHub 上查看",
+    "requires": "需要 macOS 15 或以上版本"
+  },
+  "footer": {
+    "home": "首頁",
+    "releases": "版本",
+    "issues": "問題回報"
+  },
+  "support": {
+    "close": "關閉",
+    "heading": "謝謝你。",
+    "body": "Markdown Preview 對所有人免費：沒有廣告、不需要帳號，也沒有付費版本。它由一個人獨立開發，我希望能一直這樣維持下去。",
+    "quote": "如果它對你有幫助，小額贊助（1、3 或 5 美元）就能讓它繼續免費提供給所有人。在 GitHub 上給一顆星，則能讓更多人發現它。",
+    "contribute": "贊助",
+    "star": "在 GitHub 上給星"
+  },
+  "companies": {
+    "metaTitle": "誰在使用 Markdown Preview — {count} 家公司與大學",
+    "metaDescription": "來自 {companies} 家公司與 {schools} 所大學的使用者在 GitHub 上為 Markdown Preview 加了星號。這裡是完整名單。",
+    "back": "返回",
+    "title": "誰在用它閱讀。",
+    "intro": "來自 {count} 家公司與大學的使用者在 GitHub 上為 Markdown Preview 加了星號。",
+    "companiesLabel": "公司",
+    "schoolsLabel": "大學",
+    "companiesHeading": "公司",
+    "schoolsHeading": "大學與研究機構",
+    "footnote": "資料來自在 GitHub 個人檔案中標示了公司或學校的星號使用者，另外有少數是直接向我確認的。名單上的單位都沒有為本 App 背書。發現錯誤嗎？<link>請告訴我</link>，我會將它移除。"
+  }
+}

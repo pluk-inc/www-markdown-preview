@@ -1,9 +1,22 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import LetterGroups from "../components/LetterGroups.astro";
-import SiteNav from "../components/SiteNav.astro";
-import data from "../data/companies.json";
-import { ISSUES_URL, RELEASES_URL, REPO_URL } from "../consts";
+import Layout from "../../layouts/Layout.astro";
+import LetterGroups from "../../components/LetterGroups.astro";
+import SiteNav from "../../components/SiteNav.astro";
+import data from "../../data/companies.json";
+import { ISSUES_URL, RELEASES_URL, REPO_URL } from "../../consts";
+
+import {
+  localeFromParam,
+  localePath,
+  localeStaticPaths,
+  useTranslations,
+} from "../../i18n";
+
+export const getStaticPaths = localeStaticPaths;
+
+const locale = localeFromParam(Astro.params.locale);
+const { t, rich } = useTranslations(locale);
+const home = localePath(locale);
 
 const orgCount = data.companies.length + data.schools.length;
 
@@ -25,30 +38,34 @@ const schoolGroups = groupByLetter(data.schools);
 ---
 
 <Layout
-  title={`Who uses Markdown Preview — ${orgCount} companies and universities`}
-  description={`People at ${data.companies.length} companies and ${data.schools.length} universities have starred Markdown Preview on GitHub. Here is the full list.`}
+  locale={locale}
+  path="/companies"
+  title={t("companies.metaTitle", { count: orgCount })}
+  description={t("companies.metaDescription", {
+    companies: data.companies.length,
+    schools: data.schools.length,
+  })}
 >
-  <SiteNav />
+  <SiteNav locale={locale} path="/companies" />
 
   {/* ───────── Header ───────── */}
   <section class="bg-[var(--color-fog)]">
     <div class="mx-auto max-w-[920px] px-6 pt-24 sm:pt-28 pb-20 sm:pb-24">
-      <a href="/" class="t-caption text-[var(--color-graphite)] hover:text-[var(--color-ink)] transition-colors">
-        <span aria-hidden="true">‹</span> Back
+      <a href={home} class="t-caption text-[var(--color-graphite)] hover:text-[var(--color-ink)] transition-colors">
+        <span aria-hidden="true">‹</span> {t("companies.back")}
       </a>
-      <h1 class="page-title mt-6 text-[var(--color-ink)]">Who reads with it.</h1>
+      <h1 class="page-title mt-6 text-[var(--color-ink)]">{t("companies.title")}</h1>
       <p class="t-body mt-6 max-w-[640px] text-[var(--color-slate)]">
-        People at {orgCount} companies and universities have starred Markdown
-        Preview on GitHub.
+        {t("companies.intro", { count: orgCount })}
       </p>
 
       <dl class="mt-12 grid grid-cols-2 gap-x-6 gap-y-8 max-w-[420px]">
         <div>
-          <dt class="stat-label">Companies</dt>
+          <dt class="stat-label">{t("companies.companiesLabel")}</dt>
           <dd class="stat-value">{data.companies.length}</dd>
         </div>
         <div>
-          <dt class="stat-label">Universities</dt>
+          <dt class="stat-label">{t("companies.schoolsLabel")}</dt>
           <dd class="stat-value">{data.schools.length}</dd>
         </div>
       </dl>
@@ -58,7 +75,7 @@ const schoolGroups = groupByLetter(data.schools);
   {/* ───────── Companies ───────── */}
   <section class="bg-[var(--color-snow)]">
     <div class="mx-auto max-w-[920px] px-6 pt-20 sm:pt-24 pb-16">
-      <h2 class="group-title text-[var(--color-ink)]">Companies</h2>
+      <h2 class="group-title text-[var(--color-ink)]">{t("companies.companiesHeading")}</h2>
       <LetterGroups groups={companyGroups} idPrefix="companies" />
     </div>
   </section>
@@ -66,7 +83,7 @@ const schoolGroups = groupByLetter(data.schools);
   {/* ───────── Universities ───────── */}
   <section class="bg-[var(--color-snow)]">
     <div class="mx-auto max-w-[920px] px-6 pb-14">
-      <h2 class="group-title text-[var(--color-ink)]">Universities &amp; research</h2>
+      <h2 class="group-title text-[var(--color-ink)]">{t("companies.schoolsHeading")}</h2>
       <LetterGroups groups={schoolGroups} idPrefix="schools" />
     </div>
   </section>
@@ -75,10 +92,8 @@ const schoolGroups = groupByLetter(data.schools);
   <section class="bg-[var(--color-snow)]">
     <div class="mx-auto max-w-[920px] px-6 pb-20 sm:pb-24">
       <p class="footnote">
-        <span aria-hidden="true">*</span> Based on GitHub stargazers who tagged an
-        employer or school on their profile, plus a few confirmed to me directly.
-        Nobody here has endorsed anything. Something wrong?
-        {" "}<a href={ISSUES_URL} class="link">Let me know</a> and I'll remove it.
+        <span aria-hidden="true">*</span>{" "}
+        <Fragment set:html={rich("companies.footnote", { linkHref: ISSUES_URL })} />
       </p>
     </div>
   </section>
@@ -88,9 +103,9 @@ const schoolGroups = groupByLetter(data.schools);
     <div class="mx-auto max-w-[1200px] px-6 py-10 flex flex-row items-center justify-between gap-4 t-caption text-[var(--color-graphite)]">
       <p>© {new Date().getFullYear()} Pluk.</p>
       <div class="flex items-center gap-5 sm:gap-7">
-        <a href="/" class="hover:text-[var(--color-ink)] transition-colors">Home</a>
+        <a href={home} class="hover:text-[var(--color-ink)] transition-colors">{t("footer.home")}</a>
         <a href={REPO_URL} class="hover:text-[var(--color-ink)] transition-colors">GitHub</a>
-        <a href={RELEASES_URL} class="hover:text-[var(--color-ink)] transition-colors">Releases</a>
+        <a href={RELEASES_URL} class="hover:text-[var(--color-ink)] transition-colors">{t("footer.releases")}</a>
       </div>
     </div>
   </footer>

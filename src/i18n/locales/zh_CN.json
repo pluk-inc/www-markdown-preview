@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "title": "Markdown Preview — 在 Mac 上阅读 .md 文件",
+    "description": "一款免费 Mac 应用，可将 .md（Markdown）文件以简洁易读的文档形式打开。无需设置，无需账号。支持 Quick Look 预览、文档大纲，开放源代码。",
+    "imageAlt": "Markdown Preview 在 MacBook Pro 上渲染 README 文件",
+    "appDescription": "一款免费 Mac 应用，可将 .md（Markdown）文件以简洁易读的文档形式打开。支持 Quick Look 预览、文档大纲，以及通过「打开方式」无缝切换。",
+    "appIconLabel": "Markdown Preview 应用图标"
+  },
+  "nav": {
+    "features": "功能特色",
+    "support": "赞助",
+    "download": "下载",
+    "language": "语言"
+  },
+  "hero": {
+    "titleLine1": "您的 .md 文件，",
+    "titleLine2": "终于可以轻松阅读了。",
+    "sub": "这款免费 Mac 应用可将原始 Markdown 文件转换为简洁易读的文档。无需设置，无需账号——直接打开文件即可。"
+  },
+  "trusted": {
+    "title": "受到 {count}+ 家公司团队的信赖",
+    "stars": "在 GitHub 上获得 {stars} 颗星",
+    "fullList": "查看完整列表"
+  },
+  "beforeAfter": {
+    "titleLine1": "曾经打开过 .md 文件",
+    "titleLine2": "却看到了这个？",
+    "intro": "笔记、文档，以及几乎所有 AI 工具生成的内容都以 Markdown 格式呈现——这是一种夹杂着 <mono>#</mono> 和 <mono>**</mono> 符号的纯文本。同一个文件，两种截然不同的阅读体验。",
+    "beforeCaption": "<strong>之前</strong>——Mac 显示给您的样子",
+    "afterCaption": "<strong>之后</strong>——同一文件在 Markdown Preview 中的效果",
+    "sample": {
+      "title": "发布计划",
+      "intro": "我们在 <strong>8 月 15 日</strong>发布前需要完成的所有事项。",
+      "subheading": "本周",
+      "item1": "完成定价页面",
+      "item2": "发送公告邮件",
+      "item3": "向支持团队简报",
+      "quote": "周五为销售团队进行演示。"
+    }
+  },
+  "features": {
+    "titleLine1": "设计感无处不在，却又悄然隐于无形。",
+    "titleLine2": "原生体验，浑然天成。",
+    "previous": "上一个",
+    "next": "下一个",
+    "native": {
+      "lead": "原生体验。",
+      "body": "专为 Mac 精心打造，拥有系统级应用的精致质感。即开即用，无需账号或任何设置，完全兼容您熟悉的所有快捷键。安装一次，从此无需再操心。",
+      "alt": "Markdown Preview 在 macOS 上原生渲染 Markdown 文档"
+    },
+    "outline": {
+      "lead": "快速定位。",
+      "body": "每个标题都会生成可跳转的目录。点击即可在各章节间跳转，或自然滚动浏览——当前所在标题会随您的阅读位置自动高亮。",
+      "alt": "Markdown Preview 文档大纲侧边栏，将所有标题以可导航列表的形式呈现"
+    },
+    "quickLook": {
+      "lead": "只需按下空格键。",
+      "body": "在 Finder 中选中任意 <mono>.md</mono> 文件，内置的 Quick Look 扩展即可直接在原位渲染文档。Spotlight 预览也使用相同的渲染引擎。",
+      "alt": "在 Finder 中对 Markdown 文件进行 Quick Look 预览"
+    },
+    "openWith": {
+      "lead": "准备好了就去编辑。",
+      "body": "当您想要编写内容时，Markdown Preview 可将文件移交给您偏好的编辑器——VS Code、Cursor、Zed、Sublime，或任何其他支持 Markdown 的应用。选择器会记住您上次的选择。",
+      "alt": "「打开方式」选择器，显示 Typora、Xcode、Cursor、Zed、TextEdit 和 Numbers 作为 Markdown 编辑器"
+    }
+  },
+  "faq": {
+    "title": "安装前的常见问题。",
+    "whatIsMd": {
+      "q": "什么是 .md 文件？",
+      "a": ".md 是 Markdown 的缩写——一种以纯文本方式编写文档的格式。它广泛用于笔记、项目文档、README 文件，以及 ChatGPT、Claude 等 AI 工具生成的大多数内容。用纯文本编辑器打开时，它看起来像代码，充满了 # 和 ** 符号。而用 Markdown Preview 打开，读起来就像一份普通的格式化文档。"
+    },
+    "whatFor": {
+      "q": "Markdown Preview 是用来做什么的？",
+      "a": "它能将 .md 文件转换为简洁易读的文档。双击文件，您将看到规范的标题、列表和表格，而不是原始文本。当您想要修改内容时，只需点击一下，即可将文件移交给您偏好的编辑器。"
+    },
+    "technical": {
+      "q": "使用它需要具备技术背景吗？",
+      "a": "不需要。下载后将其拖入「应用程序」文件夹，然后双击任意 .md 文件即可。无需任何设置，也无需创建账号。"
+    },
+    "finder": {
+      "q": "它支持 Finder 预览吗？",
+      "a": "支持。在 Finder 中选择任意 .md 文件，按下空格键，格式化后的文档会立即显示，无需打开任何应用。"
+    },
+    "different": {
+      "q": "它与 Typora 或 Marked 有什么不同？",
+      "a": "那些是用于编写 Markdown 的编辑器。Markdown Preview 专注于阅读：它能即时打开文件，直接在 Finder 中预览，当你需要编辑时再交由你的编辑器处理。它可以与 VS Code、Cursor、Zed 或你已在使用的任何应用配合使用。"
+    },
+    "free": {
+      "q": "它是免费的吗？",
+      "a": "是的——完全免费且开源（MIT 许可证），没有广告，也没有付费版本。如果它对你有帮助，欢迎小额捐助，但绝非必须；这些捐助有助于让它对所有人保持免费。"
+    }
+  },
+  "closing": {
+    "titleLine1": "免费。开源。",
+    "titleLine2": "专为 Mac 打造。",
+    "download": "下载 macOS 版本",
+    "github": "在 GitHub 上查看",
+    "requires": "需要 macOS 15 或更高版本"
+  },
+  "footer": {
+    "home": "主页",
+    "releases": "版本发布",
+    "issues": "问题反馈"
+  },
+  "support": {
+    "close": "关闭",
+    "heading": "感谢你。",
+    "body": "Markdown Preview 对所有人免费开放——没有广告、无需注册、也没有付费版本。它由一个人独立开发，我希望能一直保持这样。",
+    "quote": "如果它对你有帮助，小额捐助——1 美元、3 美元或 5 美元——都能帮助它对所有人保持免费。在 GitHub 上给它加颗星，也能让更多人发现它。",
+    "contribute": "捐助支持",
+    "star": "在 GitHub 上加星"
+  },
+  "companies": {
+    "metaTitle": "谁在使用 Markdown Preview—— {count} 家公司和大学",
+    "metaDescription": "来自 {companies} 家公司和 {schools} 所大学的用户已在 GitHub 上为 Markdown Preview 加星。以下是完整列表。",
+    "back": "返回",
+    "title": "谁在用它阅读。",
+    "intro": "来自 {count} 家公司和大学的用户已在 GitHub 上为 Markdown Preview 加星。",
+    "companiesLabel": "公司",
+    "schoolsLabel": "大学",
+    "companiesHeading": "公司",
+    "schoolsHeading": "高校与科研机构",
+    "footnote": "数据来源于 GitHub 上在个人资料中标注了所在公司或学校的加星用户，以及少数直接向我确认的用户。此处列出的任何机构均未对本应用作出背书。有误？<link>告诉我</link>，我会将其删除。"
+  }
+}
