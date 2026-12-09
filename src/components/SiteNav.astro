@@ -140,6 +140,11 @@ const hasLanguageMenu = localeCodes.length > 1;
     });
     menu.querySelectorAll('a[data-lang]').forEach((link) => {
       link.addEventListener('click', () => {
+        // Remember the choice (LANGUAGE_STORAGE_KEY in src/i18n), so the
+        // redirect in Layout.astro never overrides it.
+        try {
+          localStorage.setItem('mp:lang', link.dataset.lang);
+        } catch {}
         window.posthog?.capture('language_switched', { to: link.dataset.lang });
       });
     });

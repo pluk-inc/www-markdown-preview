@@ -44,6 +44,9 @@ interface LocaleInfo {
 
 export const DEFAULT_LOCALE = "en";
 
+/** localStorage key for the language a visitor picked in the language menu. */
+export const LANGUAGE_STORAGE_KEY = "mp:lang";
+
 export const LOCALES = {
   en: {
     path: "",

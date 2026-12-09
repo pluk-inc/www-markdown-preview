@@ -2,7 +2,7 @@
 import "../styles/global.css";
 import SupportPrompt from "../components/SupportPrompt.astro";
 import PostHog from "../components/posthog.astro";
-import { DEFAULT_LOCALE, LOCALES, localeCodes, localePath, useTranslations, type Locale } from "../i18n";
+import { DEFAULT_LOCALE, LANGUAGE_STORAGE_KEY, LOCALES, localeCodes, localePath, useTranslations, type Locale } from "../i18n";
 
 interface Props {
   locale: Locale;
@@ -40,6 +40,10 @@ const alternates = localeCodes.map((code) => ({
   ogLocale: LOCALES[code].ogLocale,
   href: new URL(pageHref(code), Astro.site),
 }));
+// Where this page lives in every other language, for the redirect below.
+const languageTargets = Object.fromEntries(
+  localeCodes.filter((code) => code !== DEFAULT_LOCALE).map((code) => [code, pageHref(code)]),
+);
 const defaultHref = new URL(pageHref(DEFAULT_LOCALE), Astro.site);
 const imageURL = new URL(image, Astro.site);
 
@@ -49,6 +53,34 @@ const imageURL = new URL(image, Astro.site);
 <html lang={info.lang} dir={info.rtl ? "rtl" : "ltr"}>
   <head>
     <meta charset="UTF-8" />
+    {/* A visitor who lands on the English page is sent to their own language:
+        the one they picked in the language menu, else the first language their
+        browser asks for that the site has. It runs before anything renders, and
+        only on English pages, so a link to /ja/ always stays Japanese. */}
+    {locale === DEFAULT_LOCALE && localeCodes.length > 1 && (
+      <script is:inline define:vars={{ languageTargets, DEFAULT_LOCALE, LANGUAGE_STORAGE_KEY }}>
+        (() => {
+          let code = null;
+          try {
+            code = localStorage.getItem(LANGUAGE_STORAGE_KEY);
+          } catch {}
+          if (!code) {
+            for (const raw of navigator.languages || [navigator.language || '']) {
+              const tag = String(raw).toLowerCase();
+              const base = tag.split('-')[0];
+              if (base === 'zh') code = /hant|-tw|-hk|-mo/.test(tag) ? 'zh-hant' : 'zh-hans';
+              else if (base === 'pt') code = 'pt-br';
+              else if (tag in languageTargets) code = tag;
+              else if (base in languageTargets || base === DEFAULT_LOCALE) code = base;
+              if (code) break;
+            }
+          }
+          if (code && code !== DEFAULT_LOCALE && languageTargets[code]) {
+            location.replace(languageTargets[code] + location.search + location.hash);
+          }
+        })();
+      </script>
+    )}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
