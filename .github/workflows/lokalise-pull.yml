@@ -1,0 +1,55 @@
+# Brings finished translations back from Lokalise as a pull request, so a person
+# reads them before they reach the live site.
+#
+# Does nothing until the repository has both:
+#   - variable LOKALISE_PROJECT_ID
+#   - secret   LOKALISE_API_TOKEN
+# Also needs Settings > Actions > General > "Allow GitHub Actions to create and
+# approve pull requests". See "Translations" in README.md.
+name: Lokalise pull
+
+on:
+  schedule:
+    - cron: "0 7 * * 1" # Mondays, 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: lokalise-pull
+  cancel-in-progress: true
+
+jobs:
+  pull:
+    if: vars.LOKALISE_PROJECT_ID != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download translations from Lokalise
+        uses: lokalise/lokalise-pull-action@v6.0.0
+        with:
+          api_token: ${{ secrets.LOKALISE_API_TOKEN }}
+          project_id: ${{ vars.LOKALISE_PROJECT_ID }}
+          base_lang: en
+          translations_path: src/i18n/locales
+          file_format: json
+          file_ext: json
+          flat_naming: true
+          # Name the files by language code, whatever file name the keys carry
+          # in Lokalise.
+          skip_original_filenames: true
+          pr_title: Update translations from Lokalise
+          git_commit_message: Update translations from Lokalise
+          # A string nobody has translated yet is left out of the file, and the
+          # site shows the English text for it.
+          additional_params: |
+            original_filenames: false
+            bundle_structure: src/i18n/locales/%LANG_ISO%.%FORMAT%
+            indentation: 2sp
+            export_empty_as: skip
+            replace_breaks: false

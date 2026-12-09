@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "title": "Markdown Preview — Mac'inizde .md dosyalarını okuyun",
+    "description": ".md (Markdown) dosyalarını temiz, kolay okunur belgeler olarak açan ücretsiz bir Mac uygulaması. Kurulum yok, hesap yok. Quick Look önizlemeleri, belge ana hatları, açık kaynak.",
+    "imageAlt": "Markdown Preview, MacBook Pro'da bir README dosyasını görüntülüyor",
+    "appDescription": ".md (Markdown) dosyalarını temiz, kolay okunur belgeler olarak açan ücretsiz bir Mac uygulaması. Quick Look önizlemeleri, belge ana hatları ve Birlikte Aç aktarımı.",
+    "appIconLabel": "Markdown Preview uygulama simgesi"
+  },
+  "nav": {
+    "features": "Özellikler",
+    "support": "Destekleyin",
+    "download": "İndir",
+    "language": "Dil"
+  },
+  "hero": {
+    "titleLine1": "Sizin .md dosyalarınız,",
+    "titleLine2": "nihayet okunabilir.",
+    "sub": "Ham Markdown dosyalarını gerçekten okuyabileceğiniz temiz belgelere dönüştüren ücretsiz Mac uygulaması. Kurulum yok, hesap yok — dosyayı açmanız yeterli."
+  },
+  "trusted": {
+    "title": "{count}+ şirketteki ekiplerin tercihi",
+    "stars": "GitHub'da {stars} yıldız",
+    "fullList": "Listenin tamamını görün"
+  },
+  "beforeAfter": {
+    "titleLine1": "Hiç .md dosyası açtınız mı",
+    "titleLine2": "ve bunu gördünüz mü?",
+    "intro": "Notlar, belgeler ve AI araçlarının yazdığı neredeyse her şey Markdown olarak gelir — <mono>#</mono> ve <mono>**</mono> simgeleriyle serpiştirilmiş düz metin. Aynı dosya, iki çok farklı okuma deneyimi.",
+    "beforeCaption": "<strong>Önce</strong> — Mac'inizin size gösterdiği",
+    "afterCaption": "<strong>Sonra</strong> — Markdown Preview'da aynı dosya",
+    "sample": {
+      "title": "Lansman planı",
+      "intro": "<strong>15 Ağustos</strong> lansmanından önce ihtiyacımız olan her şey.",
+      "subheading": "Bu hafta",
+      "item1": "Fiyatlandırma sayfasını tamamlayın",
+      "item2": "Duyuru e-postasını gönderin",
+      "item3": "Destek ekibini bilgilendirin",
+      "quote": "Cuma günü satış ekibi için demo."
+    }
+  },
+  "features": {
+    "titleLine1": "Gözden kaybolmak için tasarlandı.",
+    "titleLine2": "Yerel hissettirmek için geliştirildi.",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "native": {
+      "lead": "Yerel hissettirir.",
+      "body": "Bir sistem uygulamasının inceliğiyle Mac için tasarlandı. Anında açılır, hesap ya da kurulum gerektirmez ve zaten bildiğiniz tüm kısayollara saygı duyar. Bir kez yükleyin ve varlığını unutun.",
+      "alt": "Markdown Preview, macOS'te bir Markdown belgesini yerel olarak görüntülüyor"
+    },
+    "outline": {
+      "lead": "Kaldığınız yeri bulun.",
+      "body": "Her başlık, gezinebilir bir içindekiler listesine dönüşür. Bölümler arasında geçmek için tıklayın veya doğal şekilde kaydırın — etkin başlık sayfa boyunca sizi takip eder.",
+      "alt": "Markdown Preview belge ana hatları kenar çubuğu, her başlığı gezinebilir bir liste olarak gösteriyor"
+    },
+    "quickLook": {
+      "lead": "Sadece boşluk tuşuna basın.",
+      "body": "Finder'da herhangi bir <mono>.md</mono> dosyasında, birlikte gelen Quick Look eklentisi belgeyi satır içinde görüntüler. Spotlight önizlemeleri de aynı görüntüleyiciyi kullanır.",
+      "alt": "Finder'da bir Markdown dosyasının Quick Look önizlemesi"
+    },
+    "openWith": {
+      "lead": "Hazır olduğunuzda düzenleyin.",
+      "body": "Yazmak istediğinizde Markdown Preview dosyayı tercih ettiğiniz düzenleyiciye aktarır — VS Code, Cursor, Zed, Sublime veya Markdown destekleyen başka herhangi bir uygulama. Seçici son tercihinizi hatırlar.",
+      "alt": "Typora, Xcode, Cursor, Zed, TextEdit ve Numbers'ı Markdown düzenleyicileri olarak gösteren Birlikte Aç seçicisi"
+    }
+  },
+  "faq": {
+    "title": "Yüklemeden önce sorularınız mı var?",
+    "whatIsMd": {
+      "q": ".md dosyası nedir?",
+      "a": ".md, Markdown'ın kısaltmasıdır — belge yazmanın düz metin tabanlı bir yoludur. Notlar, proje belgeleri, README dosyaları ve ChatGPT ile Claude gibi AI araçlarının ürettiği içeriklerin çoğunda kullanılır. Düz metin düzenleyicide açıldığında # ve ** simgeleriyle dolu bir kod gibi görünür. Markdown Preview'da açıldığında ise normal, biçimlendirilmiş bir belge gibi okunur."
+    },
+    "whatFor": {
+      "q": "Markdown Preview ne işe yarar?",
+      "a": ".md dosyalarını temiz, kolay okunur belgelere dönüştürür. Bir dosyaya çift tıklayın; ham metin yerine düzgün başlıklar, listeler ve tablolar görürsünüz. Değişiklik yapmak istediğinizde ise tek tıklamayla dosyayı tercih ettiğiniz düzenleyiciye aktarır."
+    },
+    "technical": {
+      "q": "Kullanmak için teknik bilgiye ihtiyacım var mı?",
+      "a": "Hayır. Uygulamayı indirin, Uygulamalar klasörüne sürükleyin ve herhangi bir .md dosyasına çift tıklayın. Yapılandırılacak bir şey ya da oluşturulacak bir hesap yok."
+    },
+    "finder": {
+      "q": "Finder önizlemeleriyle çalışır mı?",
+      "a": "Evet. Finder’da herhangi bir .md dosyasını seçin ve boşluk çubuğuna basın — biçimlendirilmiş belge, bir uygulama açmadan anında görünür."
+    },
+    "different": {
+      "q": "Typora veya Marked’den farkı nedir?",
+      "a": "Bunlar Markdown yazmak için düzenleyicilerdir. Markdown Preview okumaya odaklanır: dosyaları anında açar, doğrudan Finder’dan önizler ve yazmak istediğinizde düzenleyicinize aktarır. VS Code, Cursor, Zed veya hâlihazırda kullandığınız uygulamanın yanında yer alır."
+    },
+    "free": {
+      "q": "Ücretsiz mi?",
+      "a": "Evet — ücretsiz ve açık kaynaklıdır (MIT lisanslıdır); reklam veya ücretli sürüm yoktur. İşinize yarıyorsa küçük katkılar memnuniyetle karşılanır, ancak asla zorunlu değildir; herkes için ücretsiz kalmasına yardımcı olurlar."
+    }
+  },
+  "closing": {
+    "titleLine1": "Ücretsiz. Açık kaynaklı.",
+    "titleLine2": "Mac için geliştirildi.",
+    "download": "macOS için indir",
+    "github": "GitHub’da görüntüle",
+    "requires": "macOS 15 veya sonraki bir sürümünü gerektirir"
+  },
+  "footer": {
+    "home": "Ana Sayfa",
+    "releases": "Sürümler",
+    "issues": "Sorunlar"
+  },
+  "support": {
+    "close": "Kapat",
+    "heading": "Teşekkür ederim.",
+    "body": "Markdown Preview herkes için ücretsizdir — reklam yok, hesap yok, ücretli sürüm yok. Tek bir kişi tarafından geliştiriliyor ve böyle kalmasını çok isterim.",
+    "quote": "İşinize yarıyorsa 1, 3 veya 5 dolarlık küçük bir katkı, herkes için ücretsiz kalmasına yardımcı olur. GitHub’da yıldız vermeniz, daha fazla kişinin onu bulmasına yardımcı olur.",
+    "contribute": "Katkıda bulun",
+    "star": "GitHub’da yıldız ver"
+  },
+  "companies": {
+    "metaTitle": "Markdown Preview’u kimler kullanıyor — {count} şirket ve üniversite",
+    "metaDescription": "{companies} şirkette ve {schools} üniversitede çalışan kişiler, GitHub’da Markdown Preview’a yıldız verdi. Listenin tamamı burada.",
+    "back": "Geri",
+    "title": "Onunla kimler okuyor.",
+    "intro": "{count} şirkette ve üniversitede çalışan kişiler, GitHub’da Markdown Preview’a yıldız verdi.",
+    "companiesLabel": "Şirketler",
+    "schoolsLabel": "Üniversiteler",
+    "companiesHeading": "Şirketler",
+    "schoolsHeading": "Üniversiteler ve araştırma",
+    "footnote": "GitHub’da profillerinde işverenini veya okulunu belirten yıldız verenlere ve doğrudan benimle iletişime geçerek doğrulanan birkaç kişiye dayanır. Buradaki hiç kimse herhangi bir şeyi desteklemedi. Bir sorun mu var? <link>Bana bildirin</link>, ben de kaldırayım."
+  }
+}

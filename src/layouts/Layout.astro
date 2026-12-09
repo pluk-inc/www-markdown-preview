@@ -2,28 +2,51 @@
 import "../styles/global.css";
 import SupportPrompt from "../components/SupportPrompt.astro";
 import PostHog from "../components/posthog.astro";
+import { DEFAULT_LOCALE, LOCALES, localeCodes, localePath, useTranslations, type Locale } from "../i18n";
 
 interface Props {
+  locale: Locale;
+  /** The page's path without a language prefix, e.g. `/` or `/companies`. */
+  path: string;
   title?: string;
   description?: string;
   image?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
+const { locale, path } = Astro.props;
+const { t, lineJoiner, info } = useTranslations(locale);
+
+// The link preview image shows the headline over the app window.
+const imageAlt = `Markdown Preview: ${t("hero.titleLine1")}${lineJoiner}${t("hero.titleLine2")}`;
+
 const {
-  title = "Markdown Preview — Read .md files on your Mac",
-  description = "A free Mac app that opens .md (Markdown) files as clean, readable documents. No setup, no account. Quick Look previews, document outline, open source.",
+  title = t("meta.title"),
+  description = t("meta.description"),
   image = "/og.png",
   jsonLd,
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+// Match the trailing-slash form of the URL this page is built at, so the
+// canonical and its alternates name the address the host really serves.
+const pageHref = (code: Locale) => {
+  const href = localePath(code, path);
+  return Astro.url.pathname.endsWith("/") && !href.endsWith("/") ? `${href}/` : href;
+};
+const canonicalURL = new URL(pageHref(locale), Astro.site);
+const alternates = localeCodes.map((code) => ({
+  code,
+  lang: LOCALES[code].lang,
+  ogLocale: LOCALES[code].ogLocale,
+  href: new URL(pageHref(code), Astro.site),
+}));
+const defaultHref = new URL(pageHref(DEFAULT_LOCALE), Astro.site);
 const imageURL = new URL(image, Astro.site);
 
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={info.lang} dir={info.rtl ? "rtl" : "ltr"}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -35,17 +58,23 @@ const imageURL = new URL(image, Astro.site);
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalURL} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href} />)}
+    <link rel="alternate" hreflang="x-default" href={defaultHref} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content={info.ogLocale} />
+    {alternates
+      .filter((a) => a.code !== locale)
+      .map((a) => <meta property="og:locale:alternate" content={a.ogLocale} />)}
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:image" content={imageURL} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Markdown Preview: Your .md files, finally readable. The app window shows a README as a clean document." />
+    <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={imageURL} />
-    <meta name="twitter:image:alt" content="Markdown Preview: Your .md files, finally readable. The app window shows a README as a clean document." />
+    <meta name="twitter:image:alt" content={imageAlt} />
     <title>{title}</title>
 
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
@@ -53,6 +82,6 @@ const imageURL = new URL(image, Astro.site);
   </head>
   <body>
     <slot />
-    <SupportPrompt />
+    <SupportPrompt locale={locale} />
   </body>
 </html>

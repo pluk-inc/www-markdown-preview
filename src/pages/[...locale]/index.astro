@@ -1,17 +1,29 @@
 ---
 import fs from "node:fs";
 import path from "node:path";
-import Layout from "../layouts/Layout.astro";
-import AnimatedLogo from "../components/AnimatedLogo.astro";
-import FeatureCard from "../components/FeatureCard.astro";
-import LogoMarquee from "../components/LogoMarquee.astro";
-import SiteNav from "../components/SiteNav.astro";
+import Layout from "../../layouts/Layout.astro";
+import AnimatedLogo from "../../components/AnimatedLogo.astro";
+import FeatureCard from "../../components/FeatureCard.astro";
+import LogoMarquee from "../../components/LogoMarquee.astro";
+import SiteNav from "../../components/SiteNav.astro";
 import {
   DOWNLOAD_URL as downloadUrl,
   RELEASES_URL as releasesUrl,
   REPO_URL as repoUrl,
   SITE as siteUrl,
-} from "../consts";
+} from "../../consts";
+import {
+  localeFromParam,
+  localePath,
+  localeStaticPaths,
+  useTranslations,
+} from "../../i18n";
+
+export const getStaticPaths = localeStaticPaths;
+
+const locale = localeFromParam(Astro.params.locale);
+const { t, rich, lineJoiner, info } = useTranslations(locale);
+const pageUrl = `${siteUrl}${localePath(locale)}`;
 
 const publicDir = path.resolve("./public");
 const shot = (rel: string) =>
@@ -29,9 +41,9 @@ const softwareApplicationJsonLd = {
   name: "Markdown Preview",
   applicationCategory: "ProductivityApplication",
   operatingSystem: "macOS 15 or later",
-  description:
-    "A free Mac app that opens .md (Markdown) files as clean, readable documents. Quick Look previews, document outline, and Open With handoff.",
-  url: siteUrl,
+  description: t("meta.appDescription"),
+  inLanguage: info.lang,
+  url: pageUrl,
   downloadUrl,
   codeRepository: repoUrl,
   license: `${repoUrl}/blob/main/LICENSE`,
@@ -47,36 +59,14 @@ const softwareApplicationJsonLd = {
 
 /* One source of truth for the FAQ: rendered on the page and emitted as
    FAQPage JSON-LD so answer engines can quote it directly. Plain text only. */
-const faq = [
-  {
-    q: "What is a .md file?",
-    a: ".md is short for Markdown — a plain-text way of writing documents. It's used for notes, project docs, README files, and most of what AI tools like ChatGPT and Claude produce. Opened in a plain text editor it looks like code, full of # and ** symbols. Opened in Markdown Preview, it reads like a normal formatted document.",
-  },
-  {
-    q: "What is Markdown Preview for?",
-    a: "It turns .md files into clean, readable documents. Double-click a file and you get proper headings, lists, and tables instead of raw text. When you want to make changes, one click hands the file to whichever editor you prefer.",
-  },
-  {
-    q: "Do I need to be technical to use it?",
-    a: "No. Download it, drag it into Applications, and double-click any .md file. There is nothing to set up and no account to create.",
-  },
-  {
-    q: "Does it work with Finder previews?",
-    a: "Yes. Select any .md file in Finder and press the space bar — the formatted document appears instantly, without opening an app.",
-  },
-  {
-    q: "How is it different from Typora or Marked?",
-    a: "Those are editors for writing Markdown. Markdown Preview focuses on reading: it opens files instantly, previews them straight from Finder, and hands off to your editor when you want to write. It sits beside VS Code, Cursor, Zed, or whichever app you already use.",
-  },
-  {
-    q: "Is it free?",
-    a: "Yes — free and open source (MIT licensed), with no ads and no paid version. If it's useful to you, small contributions are welcome but never required; they help keep it free for everyone.",
-  },
-];
+const faq = ["whatIsMd", "whatFor", "technical", "finder", "different", "free"].map(
+  (id) => ({ q: t(`faq.${id}.q`), a: t(`faq.${id}.a`) }),
+);
 
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  inLanguage: info.lang,
   mainEntity: faq.map(({ q, a }) => ({
     "@type": "Question",
     name: q,
@@ -95,23 +85,36 @@ const editorTiles = [
   { name: "Xcode", bg: "#147efb", letter: "X" },
   { name: "Vim", bg: "#019733", letter: "V" },
 ];
+
+/* The before/after sample: one set of strings, shown raw and rendered. */
+const sampleItems = ["item1", "item2", "item3"].map((k) => t(`beforeAfter.sample.${k}`));
+const sampleRaw = [
+  `# ${t("beforeAfter.sample.title")}`,
+  "",
+  t("beforeAfter.sample.intro").replace(/<\/?strong>/g, "**"),
+  "",
+  `## ${t("beforeAfter.sample.subheading")}`,
+  "",
+  ...sampleItems.map((item) => `- ${item}`),
+  "",
+  `> ${t("beforeAfter.sample.quote")}`,
+].join("\n");
 ---
 
-<Layout jsonLd={[softwareApplicationJsonLd, faqJsonLd]}>
-  <SiteNav />
+<Layout locale={locale} path="/" jsonLd={[softwareApplicationJsonLd, faqJsonLd]}>
+  <SiteNav locale={locale} path="/" />
 
   {/* ───────── Hero ───────── */}
   <section class="bg-[var(--color-fog)]">
     <div class="mx-auto max-w-[1200px] px-6 pt-24 sm:pt-[82px] pb-20 sm:pb-20 text-center">
-      <AnimatedLogo class="mx-auto mb-7 sm:mb-9" />
+      <AnimatedLogo class="mx-auto mb-7 sm:mb-9" label={t("meta.appIconLabel")} />
       <p class="hero-eyebrow text-[var(--color-ink)]">Markdown Preview</p>
       <h1 class="hero-title sm:-mt-1">
-        <span class="block">Your .md files,</span>
-        <span class="block">finally readable.</span>
+        <span class="block">{t("hero.titleLine1")}</span>
+        <span class="block">{t("hero.titleLine2")}</span>
       </h1>
       <p class="hero-sub mx-auto">
-        The free Mac app that turns raw Markdown files into clean documents you can
-        actually read. No setup, no account — just open the file.
+        {t("hero.sub")}
       </p>
     </div>
 
@@ -119,7 +122,7 @@ const editorTiles = [
       <div class="mx-auto max-w-[1100px] pt-12 sm:pt-10 px-6 pb-32 sm:pb-[120px]">
         <img
           src={heroShot}
-          alt="Markdown Preview rendering a README on a MacBook Pro"
+          alt={t("meta.imageAlt")}
           class="block w-full h-auto"
           width="1866"
           height="1127"
@@ -131,19 +134,15 @@ const editorTiles = [
   </section>
 
   {/* ───────── Trusted by ───────── */}
-  <LogoMarquee />
+  <LogoMarquee locale={locale} />
 
   {/* ───────── Before / after ───────── */}
   <section id="before-after" class="bg-[var(--color-fog)]">
     <div class="mx-auto max-w-[1200px] px-6 pt-32 sm:pt-[120px] pb-14 text-center">
       <h2 class="section-title mx-auto text-[var(--color-ink)]">
-        Ever opened a .md file<br class="hidden sm:inline"/> and seen this?
+        {t("beforeAfter.titleLine1")}<br class="hidden sm:inline"/>{lineJoiner}{t("beforeAfter.titleLine2")}
       </h2>
-      <p class="ba-intro mx-auto">
-        Notes, docs, and almost everything AI tools write come as Markdown — plain text
-        sprinkled with <span class="font-mono">#</span> and <span class="font-mono">**</span>
-        symbols. Same file, two very different reading experiences.
-      </p>
+      <p class="ba-intro mx-auto" set:html={rich("beforeAfter.intro")} />
     </div>
 
     <div class="mx-auto max-w-[1060px] px-6 pb-32 sm:pb-[120px]">
@@ -154,21 +153,9 @@ const editorTiles = [
               <span class="ba-lights" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="ba-filename">launch-plan.md</span>
             </div>
-            <pre class="ba-raw"># Launch plan
-
-Everything we need before the
-**August 15** launch.
-
-## This week
-
-- Finalize the pricing page
-- Send the announcement email
-- Brief the support team
-
-&gt; Demo for the sales team
-&gt; on Friday.</pre>
+            <pre class="ba-raw">{sampleRaw}</pre>
           </div>
-          <figcaption class="ba-caption"><strong>Before</strong> — what your Mac shows you</figcaption>
+          <figcaption class="ba-caption" set:html={rich("beforeAfter.beforeCaption")} />
         </figure>
 
         <div class="ba-arrow" aria-hidden="true">
@@ -182,18 +169,16 @@ Everything we need before the
               <span class="ba-filename">launch-plan.md</span>
             </div>
             <div class="ba-rendered">
-              <h3>Launch plan</h3>
-              <p>Everything we need before the <strong>August 15</strong> launch.</p>
-              <h4>This week</h4>
+              <h3>{t("beforeAfter.sample.title")}</h3>
+              <p set:html={rich("beforeAfter.sample.intro")} />
+              <h4>{t("beforeAfter.sample.subheading")}</h4>
               <ul>
-                <li>Finalize the pricing page</li>
-                <li>Send the announcement email</li>
-                <li>Brief the support team</li>
+                {sampleItems.map((item) => <li>{item}</li>)}
               </ul>
-              <blockquote>Demo for the sales team on Friday.</blockquote>
+              <blockquote>{t("beforeAfter.sample.quote")}</blockquote>
             </div>
           </div>
-          <figcaption class="ba-caption"><strong>After</strong> — the same file in Markdown Preview</figcaption>
+          <figcaption class="ba-caption" set:html={rich("beforeAfter.afterCaption")} />
         </figure>
       </div>
     </div>
@@ -203,7 +188,7 @@ Everything we need before the
   <section id="features" class="bg-[var(--color-snow)]">
     <div class="mx-auto max-w-[1200px] px-6 pt-32 sm:pt-[120px] pb-20 sm:pb-20">
       <h2 class="section-title text-[var(--color-ink)]">
-        Designed to disappear.<br class="hidden sm:inline"/> Built to feel native.
+        {t("features.titleLine1")}<br class="hidden sm:inline"/>{lineJoiner}{t("features.titleLine2")}
       </h2>
     </div>
 
@@ -215,10 +200,10 @@ Everything we need before the
 
         <FeatureCard
           src={feelsNativeShot}
-          alt="Markdown Preview rendering a Markdown document natively on macOS"
-          lead="Feels native."
+          alt={t("features.native.alt")}
+          lead={t("features.native.lead")}
         >
-          Designed for the Mac with the polish of a system app. It opens instantly, needs no account or setup, and respects every shortcut you already know. Install it once and forget it's there.
+          <Fragment set:html={rich("features.native.body")} />
 
           <div slot="fallback" class="card-mock-wrap">
             <div class="card-mock-paper">
@@ -236,10 +221,10 @@ Everything we need before the
 
         <FeatureCard
           src={outlineShot}
-          alt="Markdown Preview document outline sidebar showing every heading as a navigable list"
-          lead="Find your place."
+          alt={t("features.outline.alt")}
+          lead={t("features.outline.lead")}
         >
-          Every heading becomes a navigable table of contents. Click to jump between sections, or scroll naturally — the active heading follows you down the page.
+          <Fragment set:html={rich("features.outline.body")} />
 
           <div slot="fallback" class="card-mock-wrap">
             <div class="card-mock-paper card-mock-paper--narrow">
@@ -259,11 +244,11 @@ Everything we need before the
 
         <FeatureCard
           src={quickLookShot}
-          alt="Quick Look preview of a Markdown file in Finder"
-          lead="Just press space."
+          alt={t("features.quickLook.alt")}
+          lead={t("features.quickLook.lead")}
           wide
         >
-          On any <span class="font-mono">.md</span> file in Finder, the bundled Quick Look extension renders the document inline. Spotlight previews use the same renderer.
+          <Fragment set:html={rich("features.quickLook.body")} />
 
           <div slot="fallback" class="card-mock-wrap card-mock-wrap--column">
             <kbd class="kbd-key">Space</kbd>
@@ -273,11 +258,11 @@ Everything we need before the
 
         <FeatureCard
           src={openWithShot}
-          alt="Open With picker showing Typora, Xcode, Cursor, Zed, TextEdit and Numbers as Markdown editors"
+          alt={t("features.openWith.alt")}
           align="right-top"
-          lead="Edit when you're ready."
+          lead={t("features.openWith.lead")}
         >
-          When you want to write, Markdown Preview hands off to your editor of choice — VS Code, Cursor, Zed, Sublime, or any other Markdown-aware app. The picker remembers your last choice.
+          <Fragment set:html={rich("features.openWith.body")} />
 
           <div slot="fallback" class="card-mock-wrap">
             <div class="grid grid-cols-3 gap-4 max-w-[300px]">
@@ -294,10 +279,10 @@ Everything we need before the
 
     {/* Pagination arrows */}
     <div class="mx-auto max-w-[1200px] px-6 pb-32 sm:pb-[120px] flex justify-end gap-2">
-      <button id="features-prev" type="button" aria-label="Previous" class="arrow-btn">
+      <button id="features-prev" type="button" aria-label={t("features.previous")} class="arrow-btn">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
       </button>
-      <button id="features-next" type="button" aria-label="Next" class="arrow-btn">
+      <button id="features-next" type="button" aria-label={t("features.next")} class="arrow-btn">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
       </button>
     </div>
@@ -306,7 +291,7 @@ Everything we need before the
   {/* ───────── FAQ ───────── */}
   <section class="bg-[var(--color-snow)]">
     <div class="mx-auto max-w-[920px] px-6 py-28 sm:py-[112px]">
-      <h2 class="faq-title text-[var(--color-ink)]">Questions before you install.</h2>
+      <h2 class="faq-title text-[var(--color-ink)]">{t("faq.title")}</h2>
       <dl class="mt-14 faq-list">
         {faq.map(({ q, a }) => (
           <div class="faq-item">
@@ -322,14 +307,14 @@ Everything we need before the
   <section class="bg-[var(--color-fog)]">
     <div class="mx-auto max-w-[820px] px-6 py-32 sm:py-[120px] text-center">
       <h2 class="closing-title text-[var(--color-ink)]">
-        Free. Open source.<br/>
-        <span class="text-[var(--color-graphite)]">Built for the Mac.</span>
+        {t("closing.titleLine1")}<br/>
+        <span class="text-[var(--color-graphite)]">{t("closing.titleLine2")}</span>
       </h2>
       <div class="mt-12 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-5">
-        <a href={downloadUrl} class="btn-pill" id="cta-download">Download for macOS</a>
-        <a href={repoUrl} class="btn-ghost" id="cta-github">View on GitHub <span aria-hidden="true">›</span></a>
+        <a href={downloadUrl} class="btn-pill" id="cta-download">{t("closing.download")}</a>
+        <a href={repoUrl} class="btn-ghost" id="cta-github">{t("closing.github")} <span aria-hidden="true">›</span></a>
       </div>
-      <p class="mt-8 sm:mt-6 t-caption text-[var(--color-graphite)]">Requires macOS 15 or later</p>
+      <p class="mt-8 sm:mt-6 t-caption text-[var(--color-graphite)]">{t("closing.requires")}</p>
     </div>
   </section>
 
@@ -339,8 +324,8 @@ Everything we need before the
       <p>© {new Date().getFullYear()} Pluk.</p>
       <div class="flex items-center gap-5 sm:gap-7">
         <a href={repoUrl} class="hover:text-[var(--color-ink)] transition-colors">GitHub</a>
-        <a href={releasesUrl} class="hover:text-[var(--color-ink)] transition-colors">Releases</a>
-        <a href={`${repoUrl}/issues`} class="hover:text-[var(--color-ink)] transition-colors">Issues</a>
+        <a href={releasesUrl} class="hover:text-[var(--color-ink)] transition-colors">{t("footer.releases")}</a>
+        <a href={`${repoUrl}/issues`} class="hover:text-[var(--color-ink)] transition-colors">{t("footer.issues")}</a>
       </div>
     </div>
   </footer>
@@ -483,7 +468,7 @@ Everything we need before the
   }
   .ba-rendered ul {
     margin-top: 8px;
-    padding-left: 20px;
+    padding-inline-start: 20px;
     list-style: disc;
     font-size: 15px;
     line-height: 1.75;
@@ -492,13 +477,14 @@ Everything we need before the
   .ba-rendered blockquote {
     margin-top: 14px;
     padding: 8px 14px;
-    border-left: 2px solid var(--color-silver-mist);
+    border-inline-start: 2px solid var(--color-silver-mist);
     font-size: 15px;
     font-style: italic;
     line-height: 1.55;
     color: var(--color-ash);
     background: var(--color-fog);
-    border-radius: 0 8px 8px 0;
+    border-start-end-radius: 8px;
+    border-end-end-radius: 8px;
   }
   .ba-arrow {
     align-self: center;
@@ -518,7 +504,8 @@ Everything we need before the
     letter-spacing: -0.04px;
     color: var(--color-graphite);
   }
-  .ba-caption strong {
+  /* The caption comes in through set:html, so its <strong> carries no scope. */
+  .ba-caption :global(strong) {
     font-weight: 600;
     color: var(--color-ink);
   }
@@ -671,6 +658,10 @@ Everything we need before the
     transition: background-color 0.18s ease;
   }
   .arrow-btn:hover { background: #d8d8dc; }
+
+  /* Right-to-left pages: the arrows point the way the content flows. */
+  :global([dir="rtl"]) .arrow-btn svg,
+  :global([dir="rtl"]) .ba-arrow svg { transform: scaleX(-1); }
 </style>
 
 <script is:inline>
@@ -680,9 +671,11 @@ Everything we need before the
     const prev = document.getElementById('features-prev');
     const next = document.getElementById('features-next');
     if (scroller && prev && next) {
+      // In a right-to-left page "next" moves the row the other way.
+      const forward = getComputedStyle(scroller).direction === 'rtl' ? -1 : 1;
       const step = () => {
         const card = scroller.querySelector('article');
-        return card ? card.getBoundingClientRect().width + 24 : 480;
+        return forward * (card ? card.getBoundingClientRect().width + 24 : 480);
       };
       prev.addEventListener('click', () => {
         scroller.scrollBy({ left: -step(), behavior: 'smooth' });

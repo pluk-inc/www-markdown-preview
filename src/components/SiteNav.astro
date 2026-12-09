@@ -1,23 +1,65 @@
 ---
 /** Sticky frosted top bar, shared by every page. */
 import { DOWNLOAD_URL, REPO_URL, SPONSOR_URL } from "../consts";
+import { LOCALES, localeCodes, localePath, useTranslations, type Locale } from "../i18n";
+
+interface Props {
+  locale: Locale;
+  /** The page's path without a language prefix, e.g. `/` or `/companies`. */
+  path: string;
+}
+
+const { locale, path } = Astro.props;
+const { t } = useTranslations(locale);
+
+// The language menu takes room in the bar. On phones the GitHub text link gives
+// way to it a little earlier (the link is also in every footer), and below
+// 360px the menu itself is hidden so the bar stays on one line.
+const hasLanguageMenu = localeCodes.length > 1;
 ---
 
 <header id="site-header" class="sticky top-0 z-50 site-nav">
   <div class="mx-auto max-w-[1200px] px-6">
     <nav class="flex items-center justify-between gap-3 h-11">
-      <a href="/" class="t-caption font-semibold whitespace-nowrap text-[var(--color-ink)]">Markdown Preview</a>
+      <a href={localePath(locale)} class="t-caption font-semibold whitespace-nowrap text-[var(--color-ink)]">Markdown Preview</a>
       <div class="flex items-center whitespace-nowrap gap-3.5 sm:gap-6 t-caption text-[var(--color-ink)]">
-        <a href="/#features" class="hidden sm:inline opacity-80 hover:opacity-100 transition-opacity">Features</a>
-        <a href={REPO_URL} class="hidden min-[360px]:inline opacity-80 hover:opacity-100 transition-opacity" id="nav-github">GitHub</a>
+        <a href={localePath(locale, "/#features")} class="hidden sm:inline opacity-80 hover:opacity-100 transition-opacity">{t("nav.features")}</a>
+        <a
+          href={REPO_URL}
+          class:list={[
+            "hidden opacity-80 hover:opacity-100 transition-opacity",
+            hasLanguageMenu ? "min-[400px]:inline" : "min-[360px]:inline",
+          ]}
+          id="nav-github">GitHub</a
+        >
         <a
           href={SPONSOR_URL}
           target="_blank"
           rel="noopener"
           class="opacity-80 hover:opacity-100 transition-opacity"
-          id="nav-sponsor">Support</a
+          id="nav-sponsor">{t("nav.support")}</a
         >
-        <a href={DOWNLOAD_URL} class="btn-pill btn-pill--sm" id="nav-download">Download</a>
+        {hasLanguageMenu && (
+          <details class="lang-menu hidden min-[360px]:block" id="lang-menu">
+            <summary class="lang-toggle" aria-label={t("nav.language")} title={t("nav.language")}>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg>
+            </summary>
+            <ul class="lang-list" role="list">
+              {localeCodes.map((code) => (
+                <li>
+                  <a
+                    href={localePath(code, path)}
+                    lang={LOCALES[code].lang}
+                    hreflang={LOCALES[code].lang}
+                    aria-current={code === locale ? "true" : undefined}
+                    data-lang={code}
+                  >{LOCALES[code].label}</a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
+        <a href={DOWNLOAD_URL} class="btn-pill btn-pill--sm" id="nav-download">{t("nav.download")}</a>
       </div>
     </nav>
   </div>
@@ -30,6 +72,49 @@ import { DOWNLOAD_URL, REPO_URL, SPONSOR_URL } from "../consts";
     backdrop-filter: saturate(180%) blur(20px);
     -webkit-backdrop-filter: saturate(180%) blur(20px);
   }
+
+  /* ── Language switcher ────────────────────────────────────────────── */
+  .lang-menu {
+    position: relative;
+  }
+  .lang-toggle {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.15s ease;
+  }
+  .lang-toggle::-webkit-details-marker { display: none; }
+  .lang-toggle:hover,
+  .lang-menu[open] .lang-toggle { opacity: 1; }
+  .lang-toggle:focus-visible {
+    outline: 2px solid var(--color-azure);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .lang-list {
+    position: absolute;
+    top: calc(100% + 12px);
+    inset-inline-end: -8px;
+    min-width: 136px;
+    padding: 5px;
+    max-height: min(70vh, 440px);
+    overflow-y: auto;
+    background: var(--color-snow);
+    border-radius: 10px;
+    box-shadow:
+      0 0 0 0.5px rgba(0, 0, 0, 0.12),
+      0 12px 32px -8px rgba(0, 0, 0, 0.2);
+  }
+  .lang-list a {
+    display: block;
+    padding: 7px 10px;
+    border-radius: 6px;
+    color: var(--color-ink);
+  }
+  .lang-list a:hover { background: var(--color-fog); }
+  .lang-list a[aria-current] { font-weight: 600; }
 </style>
 
 <script is:inline>
@@ -42,4 +127,21 @@ import { DOWNLOAD_URL, REPO_URL, SPONSOR_URL } from "../consts";
   document.getElementById('nav-github')?.addEventListener('click', () => {
     window.posthog?.capture('github_link_clicked', { location: 'nav' });
   });
+
+  // Language menu: close on an outside click or Esc, and record a switch.
+  (() => {
+    const menu = document.getElementById('lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+      if (!menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') menu.open = false;
+    });
+    menu.querySelectorAll('a[data-lang]').forEach((link) => {
+      link.addEventListener('click', () => {
+        window.posthog?.capture('language_switched', { to: link.dataset.lang });
+      });
+    });
+  })();
 </script>
