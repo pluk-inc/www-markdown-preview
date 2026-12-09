@@ -52,4 +52,7 @@ jobs:
             bundle_structure: src/i18n/locales/%LANG_ISO%.%FORMAT%
             indentation: 2sp
             export_empty_as: skip
+            # Keep the keys in the order of en.json. The default is A to Z, which
+            # rewrites every file and hides the real text changes in the diff.
+            export_sort: first_added
             replace_breaks: false
