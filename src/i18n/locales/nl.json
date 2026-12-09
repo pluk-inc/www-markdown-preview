@@ -1,126 +1,126 @@
 {
-  "meta": {
-    "title": "Markdown Preview — Lees .md-bestanden op je Mac",
-    "description": "Een gratis Mac-app die .md (Markdown)-bestanden opent als overzichtelijke, leesbare documenten. Geen installatie, geen account. Quick Look-voorvertoningen, documentoverzicht, open source.",
-    "imageAlt": "Markdown Preview geeft een README weer op een MacBook Pro",
-    "appDescription": "Een gratis Mac-app die .md (Markdown)-bestanden opent als overzichtelijke, leesbare documenten. Quick Look-voorvertoningen, documentoverzicht en doorgeven via 'Open met'.",
-    "appIconLabel": "App-icoon van Markdown Preview"
-  },
-  "nav": {
-    "features": "Functies",
-    "support": "Steunen",
-    "download": "Downloaden",
-    "language": "Taal"
-  },
-  "hero": {
-    "titleLine1": "Jouw .md-bestanden,",
-    "titleLine2": "eindelijk leesbaar.",
-    "sub": "De gratis Mac-app die ruwe Markdown-bestanden omzet in overzichtelijke documenten die je gewoon kunt lezen. Geen installatie, geen account — gewoon het bestand openen."
-  },
-  "trusted": {
-    "title": "Vertrouwd door teams bij {count}+ bedrijven",
-    "stars": "{stars} sterren op GitHub",
-    "fullList": "Bekijk de volledige lijst"
-  },
   "beforeAfter": {
-    "titleLine1": "Heb je wel eens een .md-bestand geopend",
-    "titleLine2": "en dit gezien?",
-    "intro": "Notities, documenten en bijna alles wat AI-tools schrijven, komen als Markdown — platte tekst bezaaid met <mono>#</mono>- en <mono>**</mono>-symbolen. Hetzelfde bestand, twee heel verschillende leeservaringen.",
-    "beforeCaption": "<strong>Voor</strong> — wat je Mac je laat zien",
-    "afterCaption": "<strong>Na</strong> — hetzelfde bestand in Markdown Preview",
+    "afterCaption": "<strong>Na<\/strong> — hetzelfde bestand in Markdown Preview",
+    "beforeCaption": "<strong>Voor<\/strong> — wat je Mac je laat zien",
+    "intro": "Notities, documenten en bijna alles wat AI-tools schrijven, komen als Markdown — platte tekst bezaaid met <mono>#<\/mono>- en <mono>**<\/mono>-symbolen. Hetzelfde bestand, twee heel verschillende leeservaringen.",
     "sample": {
-      "title": "Lanceerplan",
-      "intro": "Alles wat we nodig hebben vóór de lancering op <strong>15 augustus</strong>.",
-      "subheading": "Deze week",
+      "intro": "Alles wat we nodig hebben vóór de lancering op <strong>15 augustus<\/strong>.",
       "item1": "De prijspagina afronden",
       "item2": "De aankondigingsmail versturen",
       "item3": "Het supportteam informeren",
-      "quote": "Demo voor het salesteam op vrijdag."
+      "quote": "Demo voor het salesteam op vrijdag.",
+      "subheading": "Deze week",
+      "title": "Lanceerplan"
+    },
+    "titleLine1": "Heb je wel eens een .md-bestand geopend",
+    "titleLine2": "en dit gezien?"
+  },
+  "closing": {
+    "download": "Download voor macOS",
+    "github": "Bekijk op GitHub",
+    "requires": "Vereist macOS 15 of nieuwer",
+    "titleLine1": "Gratis. Open source.",
+    "titleLine2": "Gemaakt voor de Mac."
+  },
+  "companies": {
+    "back": "Terug",
+    "companiesHeading": "Bedrijven",
+    "companiesLabel": "Bedrijven",
+    "footnote": "Gebaseerd op GitHub-stergevers die een werkgever of school hebben vermeld op hun profiel, plus een aantal dat mij rechtstreeks is bevestigd. Niemand hier heeft iets aanbevolen. Klopt er iets niet? <link>Laat het me weten<\/link> en ik verwijder het.",
+    "intro": "Mensen bij {count} bedrijven en universiteiten hebben Markdown Preview een ster gegeven op GitHub.",
+    "metaDescription": "Mensen bij {companies} bedrijven en {schools} universiteiten hebben Markdown Preview een ster gegeven op GitHub. Hier is de volledige lijst.",
+    "metaTitle": "Wie Markdown Preview gebruikt — {count} bedrijven en universiteiten",
+    "schoolsHeading": "Universiteiten & onderzoek",
+    "schoolsLabel": "Universiteiten",
+    "title": "Wie het gebruikt om te lezen."
+  },
+  "faq": {
+    "different": {
+      "a": "Dat zijn editors om Markdown mee te schrijven. Markdown Preview is gericht op lezen: het opent bestanden direct, toont ze meteen vanuit Finder, en geeft ze door aan je editor als je wilt schrijven. Het werkt naast VS Code, Cursor, Zed of welke app je al gebruikt.",
+      "q": "Wat is het verschil met Typora of Marked?"
+    },
+    "finder": {
+      "a": "Ja. Selecteer een .md-bestand in Finder en druk op de spatiebalk — het opgemaakte document verschijnt direct, zonder dat je een app hoeft te openen.",
+      "q": "Werkt het met Finder-voorvertoningen?"
+    },
+    "free": {
+      "a": "Ja — gratis en open source (MIT-licentie), zonder advertenties en zonder betaalde versie. Als je er wat aan hebt, zijn kleine bijdragen welkom maar nooit verplicht; ze helpen om het voor iedereen gratis te houden.",
+      "q": "Is het gratis?"
+    },
+    "technical": {
+      "a": "Nee. Download het, sleep het naar Programma's en dubbelklik op een willekeurig .md-bestand. Er is niets in te stellen en je hoeft geen account aan te maken.",
+      "q": "Moet ik technisch onderlegd zijn om het te gebruiken?"
+    },
+    "title": "Vragen voordat je installeert.",
+    "whatFor": {
+      "a": "Het zet .md-bestanden om in overzichtelijke, leesbare documenten. Dubbelklik op een bestand en je krijgt nette koppen, lijsten en tabellen in plaats van ruwe tekst. Als je wijzigingen wilt aanbrengen, geeft één klik het bestand door aan de editor van jouw keuze.",
+      "q": "Waarvoor is Markdown Preview bedoeld?"
+    },
+    "whatIsMd": {
+      "a": ".md is een afkorting voor Markdown — een manier om documenten te schrijven in platte tekst. Het wordt gebruikt voor notities, projectdocumentatie, README-bestanden en het meeste wat AI-tools zoals ChatGPT en Claude produceren. Geopend in een gewone teksteditor ziet het eruit als code, vol met # en **-symbolen. Geopend in Markdown Preview leest het als een normaal opgemaakt document.",
+      "q": "Wat is een .md-bestand?"
     }
   },
   "features": {
-    "titleLine1": "Ontworpen om te verdwijnen.",
-    "titleLine2": "Gebouwd om vertrouwd aan te voelen.",
-    "previous": "Vorige",
-    "next": "Volgende",
     "native": {
-      "lead": "Voelt vertrouwd aan.",
+      "alt": "Markdown Preview geeft een Markdown-document native weer op macOS",
       "body": "Ontworpen voor de Mac met de afwerking van een systeem-app. Hij opent direct, heeft geen account of installatie nodig en respecteert alle sneltoetsen die je al kent. Installeer hem één keer en vergeet dat hij er is.",
-      "alt": "Markdown Preview geeft een Markdown-document native weer op macOS"
+      "lead": "Voelt vertrouwd aan."
+    },
+    "next": "Volgende",
+    "openWith": {
+      "alt": "'Open met'-kiezer met Typora, Xcode, Cursor, Zed, TextEdit en Numbers als Markdown-editors",
+      "body": "Als je wilt schrijven, geeft Markdown Preview het over aan je favoriete editor — VS Code, Cursor, Zed, Sublime of een andere Markdown-geschikte app. De kiezer onthoudt je laatste keuze.",
+      "lead": "Bewerk wanneer je er klaar voor bent."
     },
     "outline": {
-      "lead": "Vind je weg.",
+      "alt": "Documentoverzicht van Markdown Preview met elke kop als navigeerbare lijst",
       "body": "Elke kop wordt een navigeerbare inhoudsopgave. Klik om tussen secties te springen, of scroll gewoon — de actieve kop volgt je mee naar beneden.",
-      "alt": "Documentoverzicht van Markdown Preview met elke kop als navigeerbare lijst"
+      "lead": "Vind je weg."
     },
+    "previous": "Vorige",
     "quickLook": {
-      "lead": "Druk gewoon op de spatiebalk.",
-      "body": "Op elk <mono>.md</mono>-bestand in Finder geeft de meegeleverde Quick Look-extensie het document inline weer. Spotlight-voorvertoningen gebruiken dezelfde weergave.",
-      "alt": "Quick Look-voorvertoning van een Markdown-bestand in Finder"
+      "alt": "Quick Look-voorvertoning van een Markdown-bestand in Finder",
+      "body": "Op elk <mono>.md<\/mono>-bestand in Finder geeft de meegeleverde Quick Look-extensie het document inline weer. Spotlight-voorvertoningen gebruiken dezelfde weergave.",
+      "lead": "Druk gewoon op de spatiebalk."
     },
-    "openWith": {
-      "lead": "Bewerk wanneer je er klaar voor bent.",
-      "body": "Als je wilt schrijven, geeft Markdown Preview het over aan je favoriete editor — VS Code, Cursor, Zed, Sublime of een andere Markdown-geschikte app. De kiezer onthoudt je laatste keuze.",
-      "alt": "'Open met'-kiezer met Typora, Xcode, Cursor, Zed, TextEdit en Numbers als Markdown-editors"
-    }
-  },
-  "faq": {
-    "title": "Vragen voordat je installeert.",
-    "whatIsMd": {
-      "q": "Wat is een .md-bestand?",
-      "a": ".md is een afkorting voor Markdown — een manier om documenten te schrijven in platte tekst. Het wordt gebruikt voor notities, projectdocumentatie, README-bestanden en het meeste wat AI-tools zoals ChatGPT en Claude produceren. Geopend in een gewone teksteditor ziet het eruit als code, vol met # en **-symbolen. Geopend in Markdown Preview leest het als een normaal opgemaakt document."
-    },
-    "whatFor": {
-      "q": "Waarvoor is Markdown Preview bedoeld?",
-      "a": "Het zet .md-bestanden om in overzichtelijke, leesbare documenten. Dubbelklik op een bestand en je krijgt nette koppen, lijsten en tabellen in plaats van ruwe tekst. Als je wijzigingen wilt aanbrengen, geeft één klik het bestand door aan de editor van jouw keuze."
-    },
-    "technical": {
-      "q": "Moet ik technisch onderlegd zijn om het te gebruiken?",
-      "a": "Nee. Download het, sleep het naar Programma's en dubbelklik op een willekeurig .md-bestand. Er is niets in te stellen en je hoeft geen account aan te maken."
-    },
-    "finder": {
-      "q": "Werkt het met Finder-voorvertoningen?",
-      "a": "Ja. Selecteer een .md-bestand in Finder en druk op de spatiebalk — het opgemaakte document verschijnt direct, zonder dat je een app hoeft te openen."
-    },
-    "different": {
-      "q": "Wat is het verschil met Typora of Marked?",
-      "a": "Dat zijn editors om Markdown mee te schrijven. Markdown Preview is gericht op lezen: het opent bestanden direct, toont ze meteen vanuit Finder, en geeft ze door aan je editor als je wilt schrijven. Het werkt naast VS Code, Cursor, Zed of welke app je al gebruikt."
-    },
-    "free": {
-      "q": "Is het gratis?",
-      "a": "Ja — gratis en open source (MIT-licentie), zonder advertenties en zonder betaalde versie. Als je er wat aan hebt, zijn kleine bijdragen welkom maar nooit verplicht; ze helpen om het voor iedereen gratis te houden."
-    }
-  },
-  "closing": {
-    "titleLine1": "Gratis. Open source.",
-    "titleLine2": "Gemaakt voor de Mac.",
-    "download": "Download voor macOS",
-    "github": "Bekijk op GitHub",
-    "requires": "Vereist macOS 15 of nieuwer"
+    "titleLine1": "Ontworpen om te verdwijnen.",
+    "titleLine2": "Gebouwd om vertrouwd aan te voelen."
   },
   "footer": {
     "home": "Home",
-    "releases": "Releases",
-    "issues": "Issues"
+    "issues": "Issues",
+    "releases": "Releases"
+  },
+  "hero": {
+    "sub": "De gratis Mac-app die ruwe Markdown-bestanden omzet in overzichtelijke documenten die je gewoon kunt lezen. Geen installatie, geen account — gewoon het bestand openen.",
+    "titleLine1": "Jouw .md-bestanden,",
+    "titleLine2": "eindelijk leesbaar."
+  },
+  "meta": {
+    "appDescription": "Een gratis Mac-app die .md (Markdown)-bestanden opent als overzichtelijke, leesbare documenten. Quick Look-voorvertoningen, documentoverzicht en doorgeven via 'Open met'.",
+    "appIconLabel": "App-icoon van Markdown Preview",
+    "description": "Een gratis Mac-app die .md (Markdown)-bestanden opent als overzichtelijke, leesbare documenten. Geen installatie, geen account. Quick Look-voorvertoningen, documentoverzicht, open source.",
+    "imageAlt": "Markdown Preview geeft een README weer op een MacBook Pro",
+    "title": "Markdown Preview — Lees .md-bestanden op je Mac"
+  },
+  "nav": {
+    "download": "Downloaden",
+    "features": "Functies",
+    "language": "Taal",
+    "support": "Steunen"
   },
   "support": {
-    "close": "Sluiten",
-    "heading": "Dank je wel.",
     "body": "Markdown Preview is gratis voor iedereen — geen advertenties, geen accounts, geen betaalde versie. Het is gemaakt door één persoon, en dat wil ik graag zo houden.",
-    "quote": "Als je er wat aan hebt, helpt een kleine bijdrage — $1, $3 of $5 — om het voor iedereen gratis te houden. Een ster op GitHub helpt meer mensen het te vinden.",
+    "close": "Sluiten",
     "contribute": "Bijdragen",
+    "heading": "Dank je wel.",
+    "quote": "Als je er wat aan hebt, helpt een kleine bijdrage — $1, $3 of $5 — om het voor iedereen gratis te houden. Een ster op GitHub helpt meer mensen het te vinden.",
     "star": "Ster op GitHub"
   },
-  "companies": {
-    "metaTitle": "Wie Markdown Preview gebruikt — {count} bedrijven en universiteiten",
-    "metaDescription": "Mensen bij {companies} bedrijven en {schools} universiteiten hebben Markdown Preview een ster gegeven op GitHub. Hier is de volledige lijst.",
-    "back": "Terug",
-    "title": "Wie het gebruikt om te lezen.",
-    "intro": "Mensen bij {count} bedrijven en universiteiten hebben Markdown Preview een ster gegeven op GitHub.",
-    "companiesLabel": "Bedrijven",
-    "schoolsLabel": "Universiteiten",
-    "companiesHeading": "Bedrijven",
-    "schoolsHeading": "Universiteiten & onderzoek",
-    "footnote": "Gebaseerd op GitHub-stergevers die een werkgever of school hebben vermeld op hun profiel, plus een aantal dat mij rechtstreeks is bevestigd. Niemand hier heeft iets aanbevolen. Klopt er iets niet? <link>Laat het me weten</link> en ik verwijder het."
+  "trusted": {
+    "fullList": "Bekijk de volledige lijst",
+    "stars": "{stars} sterren op GitHub",
+    "title": "Vertrouwd door teams bij {count}+ bedrijven"
   }
 }
