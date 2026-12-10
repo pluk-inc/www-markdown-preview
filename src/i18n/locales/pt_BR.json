@@ -1,126 +1,126 @@
 {
+  "meta": {
+    "title": "Markdown Preview — Leia arquivos .md no seu Mac",
+    "description": "Um app gratuito para Mac que abre arquivos .md (Markdown) como documentos limpos e fáceis de ler. Sem configuração, sem conta. Pré-visualizações do Quick Look, estrutura do documento e código aberto.",
+    "imageAlt": "Markdown Preview exibindo um README em um MacBook Pro",
+    "appDescription": "Um app gratuito para Mac que abre arquivos .md (Markdown) como documentos limpos e fáceis de ler. Pré-visualizações do Quick Look, estrutura do documento e opção Abrir Com.",
+    "appIconLabel": "Ícone do app Markdown Preview"
+  },
+  "nav": {
+    "features": "Recursos",
+    "support": "Apoie",
+    "download": "Baixar",
+    "language": "Idioma"
+  },
+  "hero": {
+    "titleLine1": "Seus arquivos .md,",
+    "titleLine2": "finalmente legíveis.",
+    "sub": "O app gratuito para Mac que transforma arquivos Markdown brutos em documentos limpos que você realmente consegue ler. Sem configuração, sem conta — basta abrir o arquivo."
+  },
+  "trusted": {
+    "title": "Usado por equipes de mais de {count} empresas",
+    "stars": "{stars} estrelas no GitHub",
+    "fullList": "Veja a lista completa"
+  },
   "beforeAfter": {
-    "afterCaption": "<strong>Depois<\/strong> — o mesmo arquivo no Markdown Preview",
-    "beforeCaption": "<strong>Antes<\/strong> — o que o seu Mac mostra",
-    "intro": "Notas, documentos e quase tudo o que as ferramentas de IA escrevem vêm em Markdown — texto simples com símbolos como <mono>#<\/mono> e <mono>**<\/mono>. O mesmo arquivo, duas experiências de leitura muito diferentes.",
+    "titleLine1": "Já abriu um arquivo .md",
+    "titleLine2": "e viu isto?",
+    "intro": "Notas, documentos e quase tudo o que as ferramentas de IA escrevem vêm em Markdown — texto simples com símbolos como <mono>#</mono> e <mono>**</mono>. O mesmo arquivo, duas experiências de leitura muito diferentes.",
+    "beforeCaption": "<strong>Antes</strong> — o que o seu Mac mostra",
+    "afterCaption": "<strong>Depois</strong> — o mesmo arquivo no Markdown Preview",
     "sample": {
-      "intro": "Tudo o que precisamos antes do lançamento em <strong>15 de agosto<\/strong>.",
+      "title": "Plano de lançamento",
+      "intro": "Tudo o que precisamos antes do lançamento em <strong>15 de agosto</strong>.",
+      "subheading": "Esta semana",
       "item1": "Finalizar a página de preços",
       "item2": "Enviar o e-mail de anúncio",
       "item3": "Preparar a equipe de suporte",
-      "quote": "Demonstração para a equipe de vendas na sexta-feira.",
-      "subheading": "Esta semana",
-      "title": "Plano de lançamento"
-    },
-    "titleLine1": "Já abriu um arquivo .md",
-    "titleLine2": "e viu isto?"
-  },
-  "closing": {
-    "download": "Baixar para macOS",
-    "github": "Ver no GitHub",
-    "requires": "Requer macOS 15 ou posterior",
-    "titleLine1": "Grátis. Código aberto.",
-    "titleLine2": "Feito para o Mac."
-  },
-  "companies": {
-    "back": "Voltar",
-    "companiesHeading": "Empresas",
-    "companiesLabel": "Empresas",
-    "footnote": "Com base em quem deu uma estrela no GitHub e indicou uma empresa ou instituição de ensino no perfil, além de algumas pessoas que confirmaram isso diretamente comigo. Ninguém aqui endossou nada. Há algo errado? <link>Avise-me<\/link>, e eu removo.",
-    "intro": "Pessoas de {count} empresas e universidades deram uma estrela ao Markdown Preview no GitHub.",
-    "metaDescription": "Pessoas de {companies} empresas e {schools} universidades deram uma estrela ao Markdown Preview no GitHub. Confira a lista completa.",
-    "metaTitle": "Quem usa o Markdown Preview — {count} empresas e universidades",
-    "schoolsHeading": "Universidades e pesquisa",
-    "schoolsLabel": "Universidades",
-    "title": "Quem lê com ele."
-  },
-  "faq": {
-    "different": {
-      "a": "Eles são editores para escrever em Markdown. O Markdown Preview é focado em leitura: abre arquivos instantaneamente, mostra prévias direto do Finder e abre seu editor quando você quiser escrever. Ele fica ao lado do VS Code, Cursor, Zed ou qualquer outro app que você já usa.",
-      "q": "Qual é a diferença em relação ao Typora ou ao Marked?"
-    },
-    "finder": {
-      "a": "Sim. Selecione qualquer arquivo .md no Finder e pressione a barra de espaço — o documento formatado aparecerá na hora, sem precisar abrir um app.",
-      "q": "Funciona com as pré-visualizações do Finder?"
-    },
-    "free": {
-      "a": "Sim — grátis e de código aberto (licença MIT), sem anúncios nem versão paga. Se for útil para você, pequenas contribuições são bem-vindas, mas nunca obrigatórias; elas ajudam a mantê-lo grátis para todos.",
-      "q": "É grátis?"
-    },
-    "technical": {
-      "a": "Não. Baixe-o, arraste-o para Aplicativos e clique duas vezes em qualquer arquivo .md. Não há nada para configurar nem conta para criar.",
-      "q": "Preciso ter conhecimentos técnicos para usá-lo?"
-    },
-    "title": "Perguntas antes de instalar.",
-    "whatFor": {
-      "a": "Ele transforma arquivos .md em documentos limpos e fáceis de ler. Clique duas vezes em um arquivo para ver títulos, listas e tabelas formatados, em vez de texto bruto. Quando quiser fazer alterações, basta um clique para enviar o arquivo ao editor que preferir.",
-      "q": "Para que serve o Markdown Preview?"
-    },
-    "whatIsMd": {
-      "a": ".md é a abreviação de Markdown — uma forma de escrever documentos em texto simples. É usado para notas, documentação de projetos, arquivos README e grande parte do que ferramentas de IA como ChatGPT e Claude produzem. Aberto em um editor de texto simples, parece código, cheio de símbolos # e **. Aberto no Markdown Preview, é lido como um documento normal e formatado.",
-      "q": "O que é um arquivo .md?"
+      "quote": "Demonstração para a equipe de vendas na sexta-feira."
     }
   },
   "features": {
-    "native": {
-      "alt": "Markdown Preview exibindo um documento Markdown de forma nativa no macOS",
-      "body": "Feito para o Mac, com o refinamento de um app do sistema. Abre instantaneamente, não precisa de conta nem configuração e respeita todos os atalhos que você já conhece. Instale uma vez e esqueça que ele está lá.",
-      "lead": "Parece nativo."
-    },
+    "titleLine1": "Feito para não chamar atenção.",
+    "titleLine2": "Criado para parecer nativo.",
+    "previous": "Anterior",
     "next": "Próximo",
-    "openWith": {
-      "alt": "Seletor Abrir Com mostrando Typora, Xcode, Cursor, Zed, TextEdit e Numbers como editores de Markdown",
-      "body": "Quando quiser escrever, o Markdown Preview transfere o arquivo para o editor de sua preferência — VS Code, Cursor, Zed, Sublime ou qualquer outro app compatível com Markdown. O seletor lembra sua última escolha.",
-      "lead": "Edite quando estiver pronto."
+    "native": {
+      "lead": "Parece nativo.",
+      "body": "Feito para o Mac, com o refinamento de um app do sistema. Abre instantaneamente, não precisa de conta nem configuração e respeita todos os atalhos que você já conhece. Instale uma vez e esqueça que ele está lá.",
+      "alt": "Markdown Preview exibindo um documento Markdown de forma nativa no macOS"
     },
     "outline": {
-      "alt": "Barra lateral de estrutura do documento no Markdown Preview mostrando cada título como uma lista navegável",
+      "lead": "Encontre onde você está.",
       "body": "Cada título se torna um sumário navegável. Clique para ir de uma seção a outra ou role naturalmente — o título ativo acompanha você pela página.",
-      "lead": "Encontre onde você está."
+      "alt": "Barra lateral de estrutura do documento no Markdown Preview mostrando cada título como uma lista navegável"
     },
-    "previous": "Anterior",
     "quickLook": {
-      "alt": "Pré-visualização do Quick Look de um arquivo Markdown no Finder",
-      "body": "Em qualquer arquivo <mono>.md<\/mono> no Finder, a extensão integrada do Quick Look exibe o documento na própria janela. As pré-visualizações do Spotlight usam o mesmo mecanismo de renderização.",
-      "lead": "Basta pressionar a barra de espaço."
+      "lead": "Basta pressionar a barra de espaço.",
+      "body": "Em qualquer arquivo <mono>.md</mono> no Finder, a extensão integrada do Quick Look exibe o documento na própria janela. As pré-visualizações do Spotlight usam o mesmo mecanismo de renderização.",
+      "alt": "Pré-visualização do Quick Look de um arquivo Markdown no Finder"
     },
-    "titleLine1": "Feito para não chamar atenção.",
-    "titleLine2": "Criado para parecer nativo."
+    "openWith": {
+      "lead": "Edite quando estiver pronto.",
+      "body": "Quando quiser escrever, o Markdown Preview transfere o arquivo para o editor de sua preferência — VS Code, Cursor, Zed, Sublime ou qualquer outro app compatível com Markdown. O seletor lembra sua última escolha.",
+      "alt": "Seletor Abrir Com mostrando Typora, Xcode, Cursor, Zed, TextEdit e Numbers como editores de Markdown"
+    }
+  },
+  "faq": {
+    "title": "Perguntas antes de instalar.",
+    "whatIsMd": {
+      "q": "O que é um arquivo .md?",
+      "a": ".md é a abreviação de Markdown — uma forma de escrever documentos em texto simples. É usado para notas, documentação de projetos, arquivos README e grande parte do que ferramentas de IA como ChatGPT e Claude produzem. Aberto em um editor de texto simples, parece código, cheio de símbolos # e **. Aberto no Markdown Preview, é lido como um documento normal e formatado."
+    },
+    "whatFor": {
+      "q": "Para que serve o Markdown Preview?",
+      "a": "Ele transforma arquivos .md em documentos limpos e fáceis de ler. Clique duas vezes em um arquivo para ver títulos, listas e tabelas formatados, em vez de texto bruto. Quando quiser fazer alterações, basta um clique para enviar o arquivo ao editor que preferir."
+    },
+    "technical": {
+      "q": "Preciso ter conhecimentos técnicos para usá-lo?",
+      "a": "Não. Baixe-o, arraste-o para Aplicativos e clique duas vezes em qualquer arquivo .md. Não há nada para configurar nem conta para criar."
+    },
+    "finder": {
+      "q": "Funciona com as pré-visualizações do Finder?",
+      "a": "Sim. Selecione qualquer arquivo .md no Finder e pressione a barra de espaço — o documento formatado aparecerá na hora, sem precisar abrir um app."
+    },
+    "different": {
+      "q": "Qual é a diferença em relação ao Typora ou ao Marked?",
+      "a": "Eles são editores para escrever em Markdown. O Markdown Preview é focado em leitura: abre arquivos instantaneamente, mostra prévias direto do Finder e abre seu editor quando você quiser escrever. Ele fica ao lado do VS Code, Cursor, Zed ou qualquer outro app que você já usa."
+    },
+    "free": {
+      "q": "É grátis?",
+      "a": "Sim — grátis e de código aberto (licença MIT), sem anúncios nem versão paga. Se for útil para você, pequenas contribuições são bem-vindas, mas nunca obrigatórias; elas ajudam a mantê-lo grátis para todos."
+    }
+  },
+  "closing": {
+    "titleLine1": "Grátis. Código aberto.",
+    "titleLine2": "Feito para o Mac.",
+    "download": "Baixar para macOS",
+    "github": "Ver no GitHub",
+    "requires": "Requer macOS 15 ou posterior"
   },
   "footer": {
     "home": "Início",
-    "issues": "Problemas",
-    "releases": "Versões"
-  },
-  "hero": {
-    "sub": "O app gratuito para Mac que transforma arquivos Markdown brutos em documentos limpos que você realmente consegue ler. Sem configuração, sem conta — basta abrir o arquivo.",
-    "titleLine1": "Seus arquivos .md,",
-    "titleLine2": "finalmente legíveis."
-  },
-  "meta": {
-    "appDescription": "Um app gratuito para Mac que abre arquivos .md (Markdown) como documentos limpos e fáceis de ler. Pré-visualizações do Quick Look, estrutura do documento e opção Abrir Com.",
-    "appIconLabel": "Ícone do app Markdown Preview",
-    "description": "Um app gratuito para Mac que abre arquivos .md (Markdown) como documentos limpos e fáceis de ler. Sem configuração, sem conta. Pré-visualizações do Quick Look, estrutura do documento e código aberto.",
-    "imageAlt": "Markdown Preview exibindo um README em um MacBook Pro",
-    "title": "Markdown Preview — Leia arquivos .md no seu Mac"
-  },
-  "nav": {
-    "download": "Baixar",
-    "features": "Recursos",
-    "language": "Idioma",
-    "support": "Apoie"
+    "releases": "Versões",
+    "issues": "Problemas"
   },
   "support": {
-    "body": "Markdown Preview é grátis para todos — sem anúncios, sem contas, sem versão paga. É criado por uma pessoa só, e eu adoraria mantê-lo assim.",
     "close": "Fechar",
-    "contribute": "Contribuir",
     "heading": "Obrigado.",
+    "body": "Markdown Preview é grátis para todos — sem anúncios, sem contas, sem versão paga. É criado por uma pessoa só, e eu adoraria mantê-lo assim.",
     "quote": "Se for útil para você, uma pequena contribuição — US$ 1, US$ 3 ou US$ 5 — ajuda a mantê-lo grátis para todos. Dar uma estrela no GitHub ajuda mais pessoas a encontrá-lo.",
+    "contribute": "Contribuir",
     "star": "Dar uma estrela no GitHub"
   },
-  "trusted": {
-    "fullList": "Veja a lista completa",
-    "stars": "{stars} estrelas no GitHub",
-    "title": "Usado por equipes de mais de {count} empresas"
+  "companies": {
+    "metaTitle": "Quem usa o Markdown Preview — {count} empresas e universidades",
+    "metaDescription": "Pessoas de {companies} empresas e {schools} universidades deram uma estrela ao Markdown Preview no GitHub. Confira a lista completa.",
+    "back": "Voltar",
+    "title": "Quem lê com ele.",
+    "intro": "Pessoas de {count} empresas e universidades deram uma estrela ao Markdown Preview no GitHub.",
+    "companiesLabel": "Empresas",
+    "schoolsLabel": "Universidades",
+    "companiesHeading": "Empresas",
+    "schoolsHeading": "Universidades e pesquisa",
+    "footnote": "Com base em quem deu uma estrela no GitHub e indicou uma empresa ou instituição de ensino no perfil, além de algumas pessoas que confirmaram isso diretamente comigo. Ninguém aqui endossou nada. Há algo errado? <link>Avise-me</link>, e eu removo."
   }
 }
