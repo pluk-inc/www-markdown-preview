@@ -13,12 +13,12 @@
     "language": "語言"
   },
   "hero": {
-    "titleLine1": "你的 .md 檔案，",
-    "titleLine2": "終於看得懂了。",
-    "sub": "免費的 Mac App，把原始的 Markdown 檔案變成真正讀得下去的乾淨文件。免設定、免註冊帳號，打開檔案就能讀。"
+    "titleLine1": "你的 .md 檔案",
+    "titleLine2": "終於好讀了",
+    "sub": "這個免費的 Mac App 可以讓你的 .md 檔變成讓人讀得懂的樣子，也可編輯檔案內容，免額外設定與付費，開箱即用。"
   },
   "trusted": {
-    "title": "超過 {count} 家公司的團隊都在使用",
+    "title": "超過 {count} 家公司團隊的信賴",
     "stars": "GitHub 上有 {stars} 顆星",
     "fullList": "查看完整名單"
   },
@@ -39,33 +39,33 @@
     }
   },
   "features": {
-    "titleLine1": "設計得讓你忘了它的存在。",
-    "titleLine2": "用起來就像 Mac 內建的一樣。",
+    "titleLine1": "讓你忘了它的存在",
+    "titleLine2": "就像 Mac 內建的一樣",
     "previous": "上一個",
     "next": "下一個",
     "native": {
-      "lead": "原生般的體驗。",
+      "lead": "原生般的體驗",
       "body": "專為 Mac 設計，質感就像系統內建的 App。瞬間開啟，不需要帳號，也不需要設定，你熟悉的每個快速鍵都能照常使用。裝好一次，就可以忘了它的存在。",
       "alt": "Markdown Preview 在 macOS 上以原生方式顯示 Markdown 文件"
     },
     "outline": {
-      "lead": "馬上找到位置。",
+      "lead": "馬上找到位置",
       "body": "每個標題都會變成可點選的目錄。點一下就能跳到各個段落，也可以照常捲動，目前所在的標題會跟著你一路往下。",
       "alt": "Markdown Preview 的文件大綱側邊欄，把每個標題列成可點選的清單"
     },
     "quickLook": {
-      "lead": "按一下空白鍵就好。",
+      "lead": "用空白鍵預覽",
       "body": "在 Finder 裡選取任何 <mono>.md</mono> 檔案，內建的「快速查看」延伸功能就會直接顯示排版好的文件。Spotlight 預覽也使用同一套顯示方式。",
       "alt": "在 Finder 中以「快速查看」預覽 Markdown 檔案"
     },
     "openWith": {
-      "lead": "想編輯時再編輯。",
+      "lead": "用你喜歡的編輯器",
       "body": "想動筆的時候，Markdown Preview 會把檔案交給你選擇的編輯器，例如 VS Code、Cursor、Zed、Sublime，或其他支援 Markdown 的 App。選單會記住你上次的選擇。",
       "alt": "「打開檔案的應用程式」選單，列出 Typora、Xcode、Cursor、Zed、文字編輯與 Numbers 等 Markdown 編輯器"
     }
   },
   "faq": {
-    "title": "安裝前的常見問題。",
+    "title": "安裝前的常見問題",
     "whatIsMd": {
       "q": "什麼是 .md 檔案？",
       "a": ".md 是 Markdown 的縮寫，是一種用純文字撰寫文件的方式。筆記、專案文件、README 檔案，還有 ChatGPT、Claude 這類 AI 工具產生的大部分內容，都是用這種格式。用一般的文字編輯器打開時，它看起來像程式碼，到處都是 # 和 ** 符號。用 Markdown Preview 打開，讀起來就是一份排版正常的文件。"
@@ -92,8 +92,8 @@
     }
   },
   "closing": {
-    "titleLine1": "免費。開放原始碼。",
-    "titleLine2": "為 Mac 打造。",
+    "titleLine1": "免費，開源",
+    "titleLine2": "專為 Mac 而生",
     "download": "下載 macOS 版",
     "github": "在 GitHub 上查看",
     "requires": "需要 macOS 15 或以上版本"
@@ -105,7 +105,7 @@
   },
   "support": {
     "close": "關閉",
-    "heading": "謝謝你。",
+    "heading": "謝謝你",
     "body": "Markdown Preview 對所有人免費：沒有廣告、不需要帳號，也沒有付費版本。它由一個人獨立開發，我希望能一直這樣維持下去。",
     "quote": "如果它對你有幫助，小額贊助（1、3 或 5 美元）就能讓它繼續免費提供給所有人。在 GitHub 上給一顆星，則能讓更多人發現它。",
     "contribute": "贊助",
@@ -115,7 +115,7 @@
     "metaTitle": "誰在使用 Markdown Preview — {count} 家公司與大學",
     "metaDescription": "來自 {companies} 家公司與 {schools} 所大學的使用者在 GitHub 上為 Markdown Preview 加了星號。這裡是完整名單。",
     "back": "返回",
-    "title": "誰在用它閱讀。",
+    "title": "誰在用它閱讀",
     "intro": "來自 {count} 家公司與大學的使用者在 GitHub 上為 Markdown Preview 加了星號。",
     "companiesLabel": "公司",
     "schoolsLabel": "大學",
