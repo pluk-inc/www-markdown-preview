@@ -86,6 +86,10 @@
       "q": "How is it different from Typora or Marked?",
       "a": "Those are editors for writing Markdown. Markdown Preview focuses on reading: it opens files instantly, previews them straight from Finder, and hands off to your editor when you want to write. It sits beside VS Code, Cursor, Zed, or whichever app you already use."
     },
+    "linux": {
+      "q": "Is there a Linux version?",
+      "a": "Yes, in beta. It is a native app made for Omarchy, with an Arch package and a snap for other distributions. Expect rough edges, and please report what does not work. The features on this page are those of the Mac app."
+    },
     "free": {
       "q": "Is it free?",
       "a": "Yes — free and open source (MIT licensed), with no ads and no paid version. If it's useful to you, small contributions are welcome but never required; they help keep it free for everyone."
@@ -96,7 +100,8 @@
     "titleLine2": "Built for the Mac.",
     "download": "Download for macOS",
     "github": "View on GitHub",
-    "requires": "Requires macOS 15 or later"
+    "requires": "Requires macOS 15 or later",
+    "linux": "Also on Linux, in beta"
   },
   "footer": {
     "home": "Home",

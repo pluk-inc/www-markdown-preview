@@ -1,6 +1,8 @@
 export const SITE = "https://markdownpreview.app";
 export const REPO_URL = "https://github.com/pluk-inc/markdown-preview";
 export const RELEASES_URL = `${REPO_URL}/releases`;
+// The packages and how to install them. Linux releases are never "latest".
+export const LINUX_URL = `${REPO_URL}#linux-beta`;
 export const ISSUES_URL = `${REPO_URL}/issues`;
 export const SPONSOR_URL = "https://buymeacoffee.com/pluk";
 
