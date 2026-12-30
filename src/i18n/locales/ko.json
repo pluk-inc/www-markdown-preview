@@ -92,7 +92,7 @@
     },
     "linux": {
       "q": "Linux 버전이 있나요?",
-      "a": "네, 베타 버전이 있습니다. Arch용 패키지와 다른 배포판용 snap을 제공하는 네이티브 앱입니다. 아직 작은 문제가 있을 수 있으니, 작동하지 않는 부분은 알려 주세요. 이 페이지의 기능은 Mac 앱의 기능입니다."
+      "a": "네, 테스트 버전이 있어요. 최신 버전의 Ubuntu, Debian, Fedora, Arch 및 기타 Linux 배포판을 위한 네이티브 App입니다. 아직 작은 문제가 있을 수 있으니, 작동하지 않는 부분은 신고해 주세요. 이 페이지의 기능은 Mac App의 기능입니다."
     }
   },
   "closing": {
@@ -134,7 +134,7 @@
     "title": "Markdown Preview 다운로드",
     "notes": "릴리스 노트",
     "beta": "베타",
-    "linuxNote": "Arch 및 snap을 지원하는 배포판용입니다. 베타 버전이므로 작은 문제가 있을 수 있으며, <link>작동하지 않는 부분을 알려 주세요</link>.",
+    "linuxNote": "최신 버전의 Ubuntu, Debian, Fedora, Arch 및 기타 Linux 배포판용입니다. 테스트 버전이므로 아직 작은 문제가 있을 수 있습니다. <link>작동하지 않는 부분을 신고해 주세요</link>.",
     "copy": "복사",
     "copied": "복사됨",
     "otherWays": "다른 설치 방법"

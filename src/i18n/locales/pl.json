@@ -92,7 +92,7 @@
     },
     "linux": {
       "q": "Czy jest wersja na Linuxa?",
-      "a": "Tak, w wersji beta. To natywna aplikacja, z pakietem dla Arch i snapem dla innych dystrybucji. Mogą zdarzyć się drobne usterki, dlatego prosimy o zgłaszanie tego, co nie działa. Funkcje opisane na tej stronie pochodzą z aplikacji na Maca."
+      "a": "Tak, w wersji beta. To natywna aplikacja na nowsze wersje Ubuntu, Debian, Fedora, Arch i innych dystrybucji Linuksa. Mogą się w niej jeszcze zdarzać drobne błędy, więc zgłaszaj nam, co nie działa. Funkcje opisane na tej stronie dotyczą aplikacji na Mac."
     }
   },
   "closing": {
@@ -134,7 +134,7 @@
     "title": "Pobierz Markdown Preview",
     "notes": "Lista zmian",
     "beta": "Beta",
-    "linuxNote": "Dla Arch i dystrybucji ze snap. To wersja beta, więc mogą zdarzyć się drobne usterki. <link>Zgłoś, co nie działa</link>.",
+    "linuxNote": "Na nowsze wersje Ubuntu, Debian, Fedora, Arch i innych dystrybucji Linuksa. To wersja beta, więc mogą się w niej jeszcze zdarzać drobne błędy. <link>Zgłoś, co nie działa</link>.",
     "copy": "Kopiuj",
     "copied": "Skopiowano",
     "otherWays": "Inne sposoby instalacji"
