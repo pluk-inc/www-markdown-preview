@@ -89,6 +89,10 @@
     "free": {
       "q": "무료인가요?",
       "a": "네. 광고나 유료 버전 없이 무료로 제공되는 오픈 소스 앱(MIT 라이선스)입니다. 유용하게 사용하고 계시다면 소액 후원은 언제나 환영하지만 필수는 아닙니다. 후원금은 모두에게 계속 무료로 제공하는 데 도움이 됩니다."
+    },
+    "linux": {
+      "q": "Linux 버전이 있나요?",
+      "a": "네, 베타 버전이 있습니다. Arch용 패키지와 다른 배포판용 snap을 제공하는 네이티브 앱입니다. 아직 작은 문제가 있을 수 있으니, 작동하지 않는 부분은 알려 주세요. 이 페이지의 기능은 Mac 앱의 기능입니다."
     }
   },
   "closing": {
@@ -96,7 +100,8 @@
     "titleLine2": "Mac을 위해 만들었습니다.",
     "download": "macOS용 다운로드",
     "github": "GitHub에서 보기",
-    "requires": "macOS 15 이상 필요"
+    "requires": "macOS 15 이상 필요",
+    "linux": "Linux에서도 이용 가능, 베타 버전"
   },
   "footer": {
     "home": "홈",
@@ -122,5 +127,16 @@
     "companiesHeading": "기업",
     "schoolsHeading": "대학 및 연구 기관",
     "footnote": "GitHub 프로필에 직장 또는 학교를 등록한 별표 사용자와, 저에게 직접 확인해 준 몇몇 분의 정보를 바탕으로 합니다. 여기에 있는 누구도 어떤 것을 보증한 것은 아닙니다. 잘못된 정보가 있나요? <link>알려 주세요</link>. 삭제하겠습니다."
+  },
+  "downloadPage": {
+    "metaTitle": "macOS 및 Linux용 Markdown Preview 다운로드",
+    "metaDescription": ".md 파일을 깔끔한 문서로 열어 보는 무료 앱, Markdown Preview를 다운로드하세요. macOS 15 이상용이며, Linux용은 베타 버전입니다.",
+    "title": "Markdown Preview 다운로드",
+    "notes": "릴리스 노트",
+    "beta": "베타",
+    "linuxNote": "Arch 및 snap을 지원하는 배포판용입니다. 베타 버전이므로 작은 문제가 있을 수 있으며, <link>작동하지 않는 부분을 알려 주세요</link>.",
+    "copy": "복사",
+    "copied": "복사됨",
+    "otherWays": "다른 설치 방법"
   }
 }
