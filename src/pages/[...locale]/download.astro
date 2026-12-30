@@ -6,10 +6,10 @@ import {
   DOWNLOAD_URL,
   ISSUES_URL,
   LINUX_CHANGELOG_URL,
-  LINUX_RELEASES_URL,
   RELEASES_API_URL,
   RELEASES_URL,
   REPO_URL,
+  SITE,
 } from "../../consts";
 import {
   localeFromParam,
@@ -24,25 +24,6 @@ const locale = localeFromParam(Astro.params.locale);
 const { t, rich, info } = useTranslations(locale);
 const home = localePath(locale);
 
-/* Linux packages have the version in their file name, so the links start at the
-   list of releases and the script below points them at the newest files. */
-const linuxPackages = [
-  {
-    label: "Arch, Omarchy",
-    asset: "x86_64.pkg.tar.zst",
-    command: "sudo pacman -U ~/Downloads/markdown-preview-*.pkg.tar.zst",
-  },
-  {
-    label: "Snap, x86_64",
-    asset: "amd64.snap",
-    command: "sudo snap install --dangerous ~/Downloads/markdown-preview_*.snap",
-  },
-  {
-    label: "Snap, ARM64",
-    asset: "arm64.snap",
-    command: "sudo snap install --dangerous ~/Downloads/markdown-preview_*.snap",
-  },
-];
 ---
 
 <Layout
@@ -65,22 +46,17 @@ const linuxPackages = [
             <a href={`${RELEASES_URL}/latest`} class="link" data-notes="macos">{t("downloadPage.notes")} <span aria-hidden="true">›</span></a>
           </div>
           <a href={DOWNLOAD_URL} class="btn-pill" data-download="dmg">{t("closing.download")}</a>
-          <div class="command"><code dir="ltr">brew install --cask markdown-preview</code><button type="button" class="copy">{t("downloadPage.copy")}</button></div>
+          <div class="command"><code dir="ltr">brew install --cask markdown-preview</code><button type="button" class="copy" data-copy="homebrew">{t("downloadPage.copy")}</button></div>
           <p class="note">{t("closing.requires")}</p>
         </section>
 
         <section class="system" id="linux" data-system="linux">
           <div class="system-head">
             <h2>Linux <span class="beta">{t("downloadPage.beta")}</span> <span class="release" data-release="linux"></span></h2>
-            <select id="linux-package" class="link" aria-label={t("downloadPage.package")} autocomplete="off">
-              {linuxPackages.map(({ label, asset, command }) => (
-                <option value={asset} data-command={command} data-href={LINUX_RELEASES_URL}>{label}</option>
-              ))}
-            </select>
+            <a href={LINUX_CHANGELOG_URL} class="link" data-notes="linux">{t("downloadPage.notes")} <span aria-hidden="true">›</span></a>
           </div>
-          <a href={LINUX_RELEASES_URL} class="btn-pill" id="linux-download" data-download={linuxPackages[0].asset}>{t("downloadPage.linux")}</a>
-          <div class="command"><code dir="ltr" id="linux-command">{linuxPackages[0].command}</code><button type="button" class="copy">{t("downloadPage.copy")}</button></div>
-          <p class="note" dir="auto"><Fragment set:html={rich("downloadPage.linuxNote", { linkHref: ISSUES_URL })} /> <a href={LINUX_CHANGELOG_URL} class="link" data-notes="linux">{t("downloadPage.notes")} <span aria-hidden="true">›</span></a></p>
+          <div class="command command--main"><code dir="ltr">{`curl -f ${SITE}/install.sh | sh`}</code><button type="button" class="copy" data-copy="linux">{t("downloadPage.copy")}</button></div>
+          <p class="note" dir="auto"><Fragment set:html={rich("downloadPage.linuxNote", { linkHref: ISSUES_URL })} /> <a href={`${REPO_URL}#linux-beta`} class="link">{t("downloadPage.otherWays")} <span aria-hidden="true">›</span></a></p>
         </section>
       </div>
     </div>
@@ -172,14 +148,6 @@ const linuxPackages = [
     line-height: 1.33;
     vertical-align: 1px;
   }
-  select {
-    flex: none;
-    border: none;
-    background: transparent;
-    font: inherit;
-    text-align: end;
-    cursor: pointer;
-  }
   .command {
     display: flex;
     align-items: center;
@@ -196,6 +164,8 @@ const linuxPackages = [
     line-height: 1.5;
     overflow-wrap: anywhere;
   }
+  .command--main { padding-block: 13px; }
+  .command--main code { font-size: 13px; }
   .copy {
     flex: none;
     cursor: pointer;
@@ -243,23 +213,17 @@ const linuxPackages = [
         } catch {
           return;
         }
+        window.posthog?.capture('install_command_copied', {
+          command: button.dataset.copy,
+          visitor_system: system,
+        });
         button.textContent = copied;
         setTimeout(() => (button.textContent = label), 1500);
       });
     });
 
-    const choice = document.getElementById('linux-package');
-    const showPackage = () => {
-      const { value, dataset } = choice.selectedOptions[0];
-      const link = document.getElementById('linux-download');
-      link.href = dataset.href;
-      link.dataset.download = value;
-      document.getElementById('linux-command').textContent = dataset.command;
-    };
-    choice.addEventListener('change', showPackage);
-
-    // Versions, dates, and the Linux files. Without an answer from GitHub the
-    // links keep working: they open the release pages.
+    // Versions and dates. Without an answer from GitHub the page has neither,
+    // and the links open the newest release or the changelog.
     const show = (name, release, version) => {
       const date = new Date(release.published_at).toLocaleDateString(lang, { dateStyle: 'medium' });
       const label = document.querySelector(`[data-release="${name}"]`);
@@ -274,13 +238,7 @@ const linuxPackages = [
         const mac = releases.find((r) => /^v\d/.test(r.tag_name) && !r.prerelease);
         if (mac) show('macos', mac, mac.tag_name.slice(1));
         const linux = releases.find((r) => r.tag_name.startsWith('linux-v'));
-        if (!linux) return;
-        show('linux', linux, linux.tag_name.slice('linux-v'.length));
-        for (const option of choice.options) {
-          const file = linux.assets.find((a) => a.name.endsWith(option.value));
-          if (file) option.dataset.href = file.browser_download_url;
-        }
-        showPackage();
+        if (linux) show('linux', linux, linux.tag_name.slice('linux-v'.length));
       })
       .catch(() => {});
   })();
