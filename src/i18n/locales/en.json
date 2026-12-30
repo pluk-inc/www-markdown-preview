@@ -88,7 +88,7 @@
     },
     "linux": {
       "q": "Is there a Linux version?",
-      "a": "Yes, in beta. It is a native app, with a package for Arch and a snap for other distributions. Expect rough edges, and please report what does not work. The features on this page are those of the Mac app."
+      "a": "Yes, in beta. It is a native app for recent versions of Ubuntu, Debian, Fedora, Arch, and other distributions. Expect rough edges, and please report what does not work. The features on this page are those of the Mac app."
     },
     "free": {
       "q": "Is it free?",
@@ -109,7 +109,7 @@
     "title": "Download Markdown Preview",
     "notes": "Release notes",
     "beta": "Beta",
-    "linuxNote": "For Arch and distributions with snap. It is a beta, so expect rough edges and <link>report what does not work</link>.",
+    "linuxNote": "For recent versions of Ubuntu, Debian, Fedora, Arch, and other distributions. It is a beta, so expect rough edges and <link>report what does not work</link>.",
     "copy": "Copy",
     "copied": "Copied",
     "otherWays": "Other ways to install"
