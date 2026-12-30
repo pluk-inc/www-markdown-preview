@@ -1,0 +1,50 @@
+# Sends translations that somebody corrected on GitHub to Lokalise. Without it,
+# the next "Lokalise pull" would put the old text back.
+#
+# Does nothing until the repository has both:
+#   - variable LOKALISE_PROJECT_ID
+#   - secret   LOKALISE_API_TOKEN  (a read/write token)
+# See "Translations" in README.md.
+name: Lokalise send translations
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - src/i18n/locales/*.json
+      - "!src/i18n/locales/en.json"
+  workflow_dispatch:
+    inputs:
+      since:
+        description: Send every translation that changed after this commit
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lokalise-send-translations
+  cancel-in-progress: false
+
+jobs:
+  send:
+    # What comes from Lokalise does not go back: it can be older than the text there.
+    if: >-
+      vars.LOKALISE_PROJECT_ID != '' &&
+      !startsWith(github.event.head_commit.message, 'Update translations from Lokalise')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Send the changed translations
+        env:
+          LOKALISE_API_TOKEN: ${{ secrets.LOKALISE_API_TOKEN }}
+          LOKALISE_PROJECT_ID: ${{ vars.LOKALISE_PROJECT_ID }}
+          SINCE: ${{ inputs.since || github.event.before }}
+        run: node scripts/send-translations.mjs "$SINCE"
