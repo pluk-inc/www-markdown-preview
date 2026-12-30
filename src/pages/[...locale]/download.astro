@@ -1,0 +1,245 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import AnimatedLogo from "../../components/AnimatedLogo.astro";
+import SiteNav from "../../components/SiteNav.astro";
+import {
+  DOWNLOAD_URL,
+  ISSUES_URL,
+  LINUX_CHANGELOG_URL,
+  RELEASES_API_URL,
+  RELEASES_URL,
+  REPO_URL,
+  SITE,
+} from "../../consts";
+import {
+  localeFromParam,
+  localePath,
+  localeStaticPaths,
+  useTranslations,
+} from "../../i18n";
+
+export const getStaticPaths = localeStaticPaths;
+
+const locale = localeFromParam(Astro.params.locale);
+const { t, rich, info } = useTranslations(locale);
+const home = localePath(locale);
+
+---
+
+<Layout
+  locale={locale}
+  path="/download"
+  title={t("downloadPage.metaTitle")}
+  description={t("downloadPage.metaDescription")}
+>
+  <SiteNav locale={locale} path="/download" />
+
+  <main class="download">
+    <AnimatedLogo label={t("meta.appIconLabel")} />
+    <div class="column">
+      <h1 class="page-title">{t("downloadPage.title")}</h1>
+
+      <div class="systems" id="systems">
+        <section class="system" id="macos" data-system="macos">
+          <div class="system-head">
+            <h2>macOS <span class="release" data-release="macos"></span></h2>
+            <a href={`${RELEASES_URL}/latest`} class="link" data-notes="macos">{t("downloadPage.notes")} <span aria-hidden="true">›</span></a>
+          </div>
+          <a href={DOWNLOAD_URL} class="btn-pill" data-download="dmg">{t("closing.download")}</a>
+          <div class="command"><code dir="ltr">brew install --cask markdown-preview</code><button type="button" class="copy" data-copy="homebrew">{t("downloadPage.copy")}</button></div>
+          <p class="note">{t("closing.requires")}</p>
+        </section>
+
+        <section class="system" id="linux" data-system="linux">
+          <div class="system-head">
+            <h2>Linux <span class="beta">{t("downloadPage.beta")}</span> <span class="release" data-release="linux"></span></h2>
+            <a href={LINUX_CHANGELOG_URL} class="link" data-notes="linux">{t("downloadPage.notes")} <span aria-hidden="true">›</span></a>
+          </div>
+          <div class="command command--main"><code dir="ltr">{`curl -f ${SITE}/install.sh | sh`}</code><button type="button" class="copy" data-copy="linux">{t("downloadPage.copy")}</button></div>
+          <p class="note" dir="auto"><Fragment set:html={rich("downloadPage.linuxNote", { linkHref: ISSUES_URL })} /> <a href={`${REPO_URL}#linux-beta`} class="link">{t("downloadPage.otherWays")} <span aria-hidden="true">›</span></a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-[var(--color-snow)] site-footer">
+    <div class="mx-auto max-w-[1200px] px-6 py-10 flex flex-row items-center justify-between gap-4 t-caption text-[var(--color-graphite)]">
+      <p>© {new Date().getFullYear()} Pluk.</p>
+      <div class="flex items-center gap-5 sm:gap-7">
+        <a href={home} class="hover:text-[var(--color-ink)] transition-colors">{t("footer.home")}</a>
+        <a href={REPO_URL} class="hover:text-[var(--color-ink)] transition-colors">GitHub</a>
+        <a href={RELEASES_URL} class="hover:text-[var(--color-ink)] transition-colors">{t("footer.releases")}</a>
+      </div>
+    </div>
+  </footer>
+</Layout>
+
+<style>
+  .download {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 56px;
+    max-width: 920px;
+    margin-inline: auto;
+    padding: 72px 24px 96px;
+  }
+  .download > :global(.md-logo) {
+    flex: none;
+    width: 128px;
+  }
+  .column {
+    flex: 0 1 480px;
+    min-width: 0;
+  }
+  .page-title {
+    font-family: var(--font-sf-display);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    color: var(--color-ink);
+  }
+  .systems {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    margin-top: 32px;
+  }
+  .systems[data-first="linux"] [data-system="linux"] { order: -1; }
+  .system {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.43;
+    scroll-margin-top: 64px;
+  }
+  .system-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .system-head h2 {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+  .release {
+    display: inline-block;
+    margin-inline-start: 4px;
+    color: var(--color-graphite);
+    font-size: 13px;
+    font-weight: 400;
+  }
+  @media (min-width: 480px) {
+    .release::after { content: attr(data-date); }
+  }
+  .note { color: var(--color-graphite); font-size: 13px; }
+  .beta {
+    display: inline-block;
+    margin-inline-start: 2px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--color-silver-mist);
+    color: var(--color-caution);
+    font-size: 12px;
+    line-height: 1.33;
+    vertical-align: 1px;
+  }
+  .command {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 14px;
+    border-radius: 10px;
+    background: var(--color-snow);
+  }
+  .command code {
+    flex: 1;
+    min-width: 0;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  .command--main { padding-block: 13px; }
+  .command--main code { font-size: 13px; }
+  .copy {
+    flex: none;
+    cursor: pointer;
+    color: var(--color-cobalt-link);
+    font-size: 13px;
+  }
+  .copy:hover { text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 760px) {
+    .download {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 28px 24px 56px;
+    }
+    .download > :global(.md-logo) { width: 72px; }
+    .column { flex: none; width: 100%; max-width: 480px; }
+    .page-title { font-size: 26px; text-align: center; }
+    .systems { gap: 28px; margin-top: 24px; }
+  }
+</style>
+
+<script is:inline define:vars={{ RELEASES_API_URL, lang: info.lang, copied: t("downloadPage.copied") }}>
+  (() => {
+    // The visitor's system comes first; both always show.
+    const platform = navigator.userAgentData?.platform || navigator.platform || '';
+    const onLinux = /linux/i.test(platform) && !/android/i.test(navigator.userAgent);
+    if (onLinux) document.getElementById('systems').dataset.first = 'linux';
+    const system = onLinux ? 'linux' : /mac/i.test(platform) ? 'macos' : 'other';
+
+    document.querySelectorAll('[data-download]').forEach((link) => {
+      link.addEventListener('click', () => {
+        window.posthog?.capture('download_clicked', {
+          location: 'download_page',
+          file: link.dataset.download,
+          visitor_system: system,
+        });
+      });
+    });
+
+    document.querySelectorAll('.copy').forEach((button) => {
+      const label = button.textContent;
+      button.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(button.previousElementSibling.textContent);
+        } catch {
+          return;
+        }
+        window.posthog?.capture('install_command_copied', {
+          command: button.dataset.copy,
+          visitor_system: system,
+        });
+        button.textContent = copied;
+        setTimeout(() => (button.textContent = label), 1500);
+      });
+    });
+
+    // Versions and dates. Without an answer from GitHub the page has neither,
+    // and the links open the newest release or the changelog.
+    const show = (name, release, version) => {
+      const date = new Date(release.published_at).toLocaleDateString(lang, { dateStyle: 'medium' });
+      const label = document.querySelector(`[data-release="${name}"]`);
+      label.textContent = version;
+      label.title = date;
+      label.dataset.date = ` · ${date}`;
+      document.querySelector(`[data-notes="${name}"]`).href = release.html_url;
+    };
+    fetch(RELEASES_API_URL)
+      .then((response) => (response.ok ? response.json() : []))
+      .then((releases) => {
+        const mac = releases.find((r) => /^v\d/.test(r.tag_name) && !r.prerelease);
+        if (mac) show('macos', mac, mac.tag_name.slice(1));
+        const linux = releases.find((r) => r.tag_name.startsWith('linux-v'));
+        if (linux) show('linux', linux, linux.tag_name.slice('linux-v'.length));
+      })
+      .catch(() => {});
+  })();
+</script>

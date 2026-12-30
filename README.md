@@ -14,7 +14,7 @@ Built with Astro + Tailwind, deployed as static assets to Cloudflare Workers.
 │   ├── components/        # FeatureCard.astro
 │   ├── i18n/              # Translations — locales/*.json, one file per language
 │   ├── layouts/           # Layout.astro — <head>, analytics, fonts
-│   ├── pages/[...locale]/ # index.astro, companies.astro — built once per language
+│   ├── pages/[...locale]/ # index.astro, download.astro, companies.astro — built once per language
 │   └── styles/            # global.css — design tokens, typography
 ├── astro.config.mjs
 ├── wrangler.jsonc         # Cloudflare static-asset deploy config

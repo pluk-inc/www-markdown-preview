@@ -59,7 +59,7 @@ const softwareApplicationJsonLd = {
 
 /* One source of truth for the FAQ: rendered on the page and emitted as
    FAQPage JSON-LD so answer engines can quote it directly. Plain text only. */
-const faq = ["whatIsMd", "whatFor", "technical", "finder", "different", "free"].map(
+const faq = ["whatIsMd", "whatFor", "technical", "finder", "different", "linux", "free"].map(
   (id) => ({ q: t(`faq.${id}.q`), a: t(`faq.${id}.a`) }),
 );
 
@@ -315,6 +315,7 @@ const sampleRaw = [
         <a href={repoUrl} class="btn-ghost" id="cta-github">{t("closing.github")} <span aria-hidden="true">›</span></a>
       </div>
       <p class="mt-8 sm:mt-6 t-caption text-[var(--color-graphite)]">{t("closing.requires")}</p>
+      <p class="mt-2 t-caption"><a href={localePath(locale, "/download#linux")} class="link" id="cta-linux">{t("closing.linux")} <span aria-hidden="true">›</span></a></p>
     </div>
   </section>
 
