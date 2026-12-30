@@ -92,7 +92,7 @@
     },
     "linux": {
       "q": "Linux sürümü var mı?",
-      "a": "Evet, beta sürümü var. Yerel bir uygulama; Arch için bir paketi, diğer dağıtımlar için de bir snap paketi bulunuyor. Küçük aksaklıklar olabilir; lütfen çalışmayan şeyleri bildirin. Bu sayfadaki özellikler Mac uygulamasına aittir."
+      "a": "Evet, beta sürümü mevcut. Ubuntu, Debian, Fedora, Arch ve diğer dağıtımların güncel sürümleri için yerel bir uygulamadır. Küçük sorunlar olabilir; çalışmayanları lütfen bildirin. Bu sayfadaki özellikler Mac uygulamasına aittir."
     }
   },
   "closing": {
@@ -134,7 +134,7 @@
     "title": "Markdown Preview’ü indirin",
     "notes": "Sürüm notları",
     "beta": "Beta",
-    "linuxNote": "Arch ve snap destekli dağıtımlar için. Bu bir beta sürümü; bu nedenle küçük aksaklıklar olabilir. <link>Çalışmayan şeyleri bildirin</link>.",
+    "linuxNote": "Ubuntu, Debian, Fedora, Arch ve diğer dağıtımların güncel sürümleri için. Beta sürümü olduğundan küçük sorunlar olabilir; <link>çalışmayanları bildirin</link>.",
     "copy": "Kopyala",
     "copied": "Kopyalandı",
     "otherWays": "Diğer yükleme yöntemleri"

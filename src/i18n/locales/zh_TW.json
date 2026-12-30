@@ -92,7 +92,7 @@
     },
     "linux": {
       "q": "有 Linux 版本嗎？",
-      "a": "有的，目前為測試版。它是原生 App，提供 Arch 套件，其他發行版則可使用 snap。可能還有一些小瑕疵，若發現哪裡無法正常運作，也請回報給我們。本頁介紹的功能均為 Mac 版 App 的功能。"
+      "a": "有，目前是測試版。這是一款原生 App，適用於較新版本的 Ubuntu、Debian、Fedora、Arch 以及其他 Linux 發行版。App 可能還有一些小問題，如果遇到無法正常運作的地方，請回報給我們。本頁介紹的功能是 Mac 版 App 的功能。"
     }
   },
   "closing": {
@@ -134,7 +134,7 @@
     "title": "下載 Markdown Preview",
     "notes": "版本資訊",
     "beta": "測試版",
-    "linuxNote": "適用於 Arch 與支援 snap 的發行版。這是測試版，可能還有一些小瑕疵，若遇到問題，歡迎<link>回報無法正常運作的地方</link>。",
+    "linuxNote": "適用於較新版本的 Ubuntu、Debian、Fedora、Arch 以及其他 Linux 發行版。目前是測試版，可能還有一些小問題，歡迎<link>回報無法正常運作的地方</link>。",
     "copy": "複製",
     "copied": "已複製",
     "otherWays": "其他安裝方式"

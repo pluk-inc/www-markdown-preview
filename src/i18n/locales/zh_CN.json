@@ -92,7 +92,7 @@
     },
     "linux": {
       "q": "有 Linux 版本吗？",
-      "a": "有，目前是测试版。它是原生应用，为 Arch 提供了软件包，其他发行版可以使用 snap。可能还有一些小毛病，如果遇到问题，请告诉我们。本页介绍的功能都是 Mac 版应用的功能。"
+      "a": "有，目前是测试版。这是一款原生应用，适用于较新版本的 Ubuntu、Debian、Fedora、Arch 以及其他 Linux 发行版。应用可能还存在一些小问题，如果遇到无法正常使用的地方，请告诉我们。本页介绍的功能均来自 Mac 版应用。"
     }
   },
   "closing": {
@@ -134,7 +134,7 @@
     "title": "下载 Markdown Preview",
     "notes": "更新说明",
     "beta": "测试版",
-    "linuxNote": "适用于 Arch 和支持 snap 的发行版。这是测试版，可能还有一些小毛病，欢迎<link>反馈遇到的问题</link>。",
+    "linuxNote": "适用于较新版本的 Ubuntu、Debian、Fedora、Arch 以及其他 Linux 发行版。目前是测试版，可能还存在一些小问题，欢迎<link>反馈无法正常使用的地方</link>。",
     "copy": "复制",
     "copied": "已复制",
     "otherWays": "其他安装方式"
