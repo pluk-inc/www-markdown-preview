@@ -107,15 +107,13 @@
     "metaTitle": "Download Markdown Preview for macOS and Linux",
     "metaDescription": "Download Markdown Preview, the free app that opens .md files as clean documents. For macOS 15 or later, and for Linux in beta.",
     "title": "Download Markdown Preview",
-    "homebrew": "Or install it with Homebrew:",
     "notes": "Release notes",
     "beta": "Beta",
     "linuxNote": "A native app that also follows your theme on Omarchy. It is a beta, so expect rough edges and <link>report what does not work</link>.",
-    "arch": "Omarchy and Arch",
-    "snap": "Other distributions, with snap",
-    "file": "Download for {arch}",
     "copy": "Copy",
-    "copied": "Copied"
+    "copied": "Copied",
+    "linux": "Download for Linux",
+    "package": "Linux package"
   },
   "footer": {
     "home": "Home",
