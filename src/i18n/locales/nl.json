@@ -92,7 +92,7 @@
     },
     "linux": {
       "q": "Is er een Linux-versie?",
-      "a": "Ja, in bèta. Het is een native app, met een pakket voor Arch en een snap voor andere distributies. Je kunt nog wat oneffenheden verwachten, dus meld het ons graag als iets niet werkt. De functies op deze pagina zijn die van de Mac-app."
+      "a": "Ja, in bèta. Het is een native app voor recente versies van Ubuntu, Debian, Fedora, Arch en andere Linux-distributies. Het kan nog kleine problemen hebben, dus meld het alsjeblieft als iets niet werkt. De functies op deze pagina zijn die van de Mac-app."
     }
   },
   "closing": {
@@ -134,7 +134,7 @@
     "title": "Download Markdown Preview",
     "notes": "Release-opmerkingen",
     "beta": "Bèta",
-    "linuxNote": "Voor Arch en distributies met snap. Het is een bètaversie, dus verwacht nog wat oneffenheden en <link>meld wat niet werkt</link>.",
+    "linuxNote": "Voor recente versies van Ubuntu, Debian, Fedora, Arch en andere Linux-distributies. Het is een bèta, dus er kunnen nog kleine problemen zijn. <link>Meld wat niet werkt</link>.",
     "copy": "Kopieer",
     "copied": "Gekopieerd",
     "otherWays": "Andere manieren om te installeren"
