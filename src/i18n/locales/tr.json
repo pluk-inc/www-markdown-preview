@@ -89,6 +89,10 @@
     "free": {
       "q": "Ücretsiz mi?",
       "a": "Evet — ücretsiz ve açık kaynaklıdır (MIT lisanslıdır); reklam veya ücretli sürüm yoktur. İşinize yarıyorsa küçük katkılar memnuniyetle karşılanır, ancak asla zorunlu değildir; herkes için ücretsiz kalmasına yardımcı olurlar."
+    },
+    "linux": {
+      "q": "Linux sürümü var mı?",
+      "a": "Evet, beta sürümü var. Yerel bir uygulama; Arch için bir paketi, diğer dağıtımlar için de bir snap paketi bulunuyor. Küçük aksaklıklar olabilir; lütfen çalışmayan şeyleri bildirin. Bu sayfadaki özellikler Mac uygulamasına aittir."
     }
   },
   "closing": {
@@ -96,7 +100,8 @@
     "titleLine2": "Mac için geliştirildi.",
     "download": "macOS için indir",
     "github": "GitHub’da görüntüle",
-    "requires": "macOS 15 veya sonraki bir sürümünü gerektirir"
+    "requires": "macOS 15 veya sonraki bir sürümünü gerektirir",
+    "linux": "Linux'ta da mevcut, beta sürümünde"
   },
   "footer": {
     "home": "Ana Sayfa",
@@ -122,5 +127,16 @@
     "companiesHeading": "Şirketler",
     "schoolsHeading": "Üniversiteler ve araştırma",
     "footnote": "GitHub’da profillerinde işverenini veya okulunu belirten yıldız verenlere ve doğrudan benimle iletişime geçerek doğrulanan birkaç kişiye dayanır. Buradaki hiç kimse herhangi bir şeyi desteklemedi. Bir sorun mu var? <link>Bana bildirin</link>, ben de kaldırayım."
+  },
+  "downloadPage": {
+    "metaTitle": "Markdown Preview’ü macOS ve Linux için indirin",
+    "metaDescription": ".md dosyalarını temiz belgeler olarak açan ücretsiz uygulama Markdown Preview’ü indirin. macOS 15 veya sonrası için, ayrıca beta sürümünde Linux için.",
+    "title": "Markdown Preview’ü indirin",
+    "notes": "Sürüm notları",
+    "beta": "Beta",
+    "linuxNote": "Arch ve snap destekli dağıtımlar için. Bu bir beta sürümü; bu nedenle küçük aksaklıklar olabilir. <link>Çalışmayan şeyleri bildirin</link>.",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "otherWays": "Diğer yükleme yöntemleri"
   }
 }

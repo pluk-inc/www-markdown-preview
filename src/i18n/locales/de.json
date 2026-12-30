@@ -89,6 +89,10 @@
     "free": {
       "q": "Ist es kostenlos?",
       "a": "Ja – kostenlos und Open Source (MIT-Lizenz), ohne Werbung und ohne kostenpflichtige Version. Wenn es dir nützlich ist, sind kleine Beiträge willkommen, aber nie erforderlich; sie helfen dabei, es für alle kostenlos zu halten."
+    },
+    "linux": {
+      "q": "Gibt es eine Linux-Version?",
+      "a": "Ja, als Beta. Es ist eine native App, mit einem Paket für Arch und einem snap für andere Distributionen. Rechnen Sie mit kleinen Macken und melden Sie uns bitte, was nicht funktioniert. Die Funktionen auf dieser Seite sind die der Mac-App."
     }
   },
   "closing": {
@@ -96,7 +100,8 @@
     "titleLine2": "Für den Mac gemacht.",
     "download": "Für macOS laden",
     "github": "Auf GitHub ansehen",
-    "requires": "Erfordert macOS 15 oder neuer"
+    "requires": "Erfordert macOS 15 oder neuer",
+    "linux": "Auch für Linux, als Beta"
   },
   "footer": {
     "home": "Startseite",
@@ -122,5 +127,16 @@
     "companiesHeading": "Unternehmen",
     "schoolsHeading": "Universitäten & Forschung",
     "footnote": "Basierend auf GitHub-Stargazers, die auf ihrem Profil einen Arbeitgeber oder eine Schule angegeben haben, sowie einigen, die mir direkt bestätigt wurden. Niemand hier hat irgendetwas befürwortet. Etwas stimmt nicht? <link>Sag mir Bescheid</link> und ich entferne es."
+  },
+  "downloadPage": {
+    "metaTitle": "Markdown Preview für macOS und Linux herunterladen",
+    "metaDescription": "Laden Sie Markdown Preview herunter, die kostenlose App, die .md-Dateien als übersichtliche Dokumente öffnet. Für macOS 15 oder neuer und für Linux als Beta.",
+    "title": "Markdown Preview herunterladen",
+    "notes": "Versionshinweise",
+    "beta": "Beta",
+    "linuxNote": "Für Arch und Distributionen mit snap. Es ist eine Beta, rechnen Sie also mit kleinen Macken und <link>melden Sie, was nicht funktioniert</link>.",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "otherWays": "Weitere Installationsmöglichkeiten"
   }
 }
