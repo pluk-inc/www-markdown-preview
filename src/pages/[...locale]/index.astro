@@ -8,7 +8,6 @@ import LogoMarquee from "../../components/LogoMarquee.astro";
 import SiteNav from "../../components/SiteNav.astro";
 import {
   DOWNLOAD_URL as downloadUrl,
-  LINUX_URL as linuxUrl,
   RELEASES_URL as releasesUrl,
   REPO_URL as repoUrl,
   SITE as siteUrl,
@@ -316,7 +315,7 @@ const sampleRaw = [
         <a href={repoUrl} class="btn-ghost" id="cta-github">{t("closing.github")} <span aria-hidden="true">›</span></a>
       </div>
       <p class="mt-8 sm:mt-6 t-caption text-[var(--color-graphite)]">{t("closing.requires")}</p>
-      <p class="mt-2 t-caption"><a href={linuxUrl} class="link" id="cta-linux">{t("closing.linux")} <span aria-hidden="true">›</span></a></p>
+      <p class="mt-2 t-caption"><a href={localePath(locale, "/download#linux")} class="link" id="cta-linux">{t("closing.linux")} <span aria-hidden="true">›</span></a></p>
     </div>
   </section>
 

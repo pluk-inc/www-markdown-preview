@@ -1,6 +1,6 @@
 ---
 /** Sticky frosted top bar, shared by every page. */
-import { DOWNLOAD_URL, REPO_URL, SPONSOR_URL } from "../consts";
+import { REPO_URL, SPONSOR_URL } from "../consts";
 import { LOCALES, localeCodes, localePath, useTranslations, type Locale } from "../i18n";
 
 interface Props {
@@ -59,7 +59,7 @@ const hasLanguageMenu = localeCodes.length > 1;
             </ul>
           </details>
         )}
-        <a href={DOWNLOAD_URL} class="btn-pill btn-pill--sm" id="nav-download">{t("nav.download")}</a>
+        <a href={localePath(locale, "/download")} class="btn-pill btn-pill--sm" id="nav-download">{t("nav.download")}</a>
       </div>
     </nav>
   </div>
@@ -119,7 +119,7 @@ const hasLanguageMenu = localeCodes.length > 1;
 
 <script is:inline>
   document.getElementById('nav-download')?.addEventListener('click', () => {
-    window.posthog?.capture('download_clicked', { location: 'nav' });
+    window.posthog?.capture('download_page_opened', { location: 'nav' });
   });
   document.getElementById('nav-sponsor')?.addEventListener('click', () => {
     window.posthog?.capture('sponsor_clicked', { location: 'nav' });

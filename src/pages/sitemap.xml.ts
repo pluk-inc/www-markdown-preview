@@ -5,7 +5,7 @@ import { DEFAULT_LOCALE, LOCALES, localeCodes, localePath } from "../i18n";
 // Canonical paths, without a language prefix. Add new pages here when they ship
 // so the next build regenerates sitemap.xml with them included. Every path is
 // listed once per language, each entry pointing at its translations.
-const paths = ["/", "/companies"];
+const paths = ["/", "/download", "/companies"];
 
 export const GET: APIRoute = () => {
   const lastmod = new Date().toISOString().slice(0, 10);
