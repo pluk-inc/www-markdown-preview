@@ -89,6 +89,10 @@
     "free": {
       "q": "它是免费的吗？",
       "a": "是的——完全免费且开源（MIT 许可证），没有广告，也没有付费版本。如果它对你有帮助，欢迎小额捐助，但绝非必须；这些捐助有助于让它对所有人保持免费。"
+    },
+    "linux": {
+      "q": "有 Linux 版本吗？",
+      "a": "有，目前是测试版。它是原生应用，为 Arch 提供了软件包，其他发行版可以使用 snap。可能还有一些小毛病，如果遇到问题，请告诉我们。本页介绍的功能都是 Mac 版应用的功能。"
     }
   },
   "closing": {
@@ -96,7 +100,8 @@
     "titleLine2": "专为 Mac 打造。",
     "download": "下载 macOS 版本",
     "github": "在 GitHub 上查看",
-    "requires": "需要 macOS 15 或更高版本"
+    "requires": "需要 macOS 15 或更高版本",
+    "linux": "也有 Linux 测试版"
   },
   "footer": {
     "home": "主页",
@@ -122,5 +127,16 @@
     "companiesHeading": "公司",
     "schoolsHeading": "高校与科研机构",
     "footnote": "数据来源于 GitHub 上在个人资料中标注了所在公司或学校的加星用户，以及少数直接向我确认的用户。此处列出的任何机构均未对本应用作出背书。有误？<link>告诉我</link>，我会将其删除。"
+  },
+  "downloadPage": {
+    "metaTitle": "下载适用于 macOS 和 Linux 的 Markdown Preview",
+    "metaDescription": "下载 Markdown Preview，这款免费应用可以把 .md 文件打开成清爽易读的文档。支持 macOS 15 或更高版本，也有 Linux 测试版。",
+    "title": "下载 Markdown Preview",
+    "notes": "更新说明",
+    "beta": "测试版",
+    "linuxNote": "适用于 Arch 和支持 snap 的发行版。这是测试版，可能还有一些小毛病，欢迎<link>反馈遇到的问题</link>。",
+    "copy": "复制",
+    "copied": "已复制",
+    "otherWays": "其他安装方式"
   }
 }

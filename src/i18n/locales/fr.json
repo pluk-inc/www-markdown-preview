@@ -89,6 +89,10 @@
     "free": {
       "q": "Est-il gratuit ?",
       "a": "Oui — gratuit et open source (licence MIT), sans publicité ni version payante. S'il vous est utile, les petites contributions sont les bienvenues, mais jamais obligatoires ; elles aident à le maintenir gratuit pour tout le monde."
+    },
+    "linux": {
+      "q": "Existe-t-il une version Linux ?",
+      "a": "Oui, en version bêta. C’est une application native, avec un paquet pour Arch et un snap pour les autres distributions. Quelques défauts sont à prévoir : n’hésitez pas à nous signaler ce qui ne fonctionne pas. Les fonctionnalités présentées sur cette page sont celles de l’application Mac."
     }
   },
   "closing": {
@@ -96,7 +100,8 @@
     "titleLine2": "Conçu pour Mac.",
     "download": "Télécharger pour macOS",
     "github": "Voir sur GitHub",
-    "requires": "Nécessite macOS 15 ou version ultérieure"
+    "requires": "Nécessite macOS 15 ou version ultérieure",
+    "linux": "Aussi sur Linux, en bêta"
   },
   "footer": {
     "home": "Accueil",
@@ -122,5 +127,16 @@
     "companiesHeading": "Entreprises",
     "schoolsHeading": "Universités et recherche",
     "footnote": "Basé sur les utilisateurs GitHub ayant indiqué un employeur ou un établissement sur leur profil, ainsi que quelques-uns confirmés directement. Personne ici n'a approuvé quoi que ce soit. Une erreur ? <link>Signalez-le-moi</link> et je le retirerai."
+  },
+  "downloadPage": {
+    "metaTitle": "Télécharger Markdown Preview pour macOS et Linux",
+    "metaDescription": "Téléchargez Markdown Preview, l’application gratuite qui ouvre les fichiers .md sous forme de documents clairs. Pour macOS 15 ou version ultérieure, et pour Linux en bêta.",
+    "title": "Télécharger Markdown Preview",
+    "notes": "Notes de version",
+    "beta": "Bêta",
+    "linuxNote": "Pour Arch et les distributions compatibles avec snap. C’est une version bêta : quelques défauts sont à prévoir, alors <link>signalez ce qui ne fonctionne pas</link>.",
+    "copy": "Copier",
+    "copied": "Copié",
+    "otherWays": "Autres façons d’installer"
   }
 }
