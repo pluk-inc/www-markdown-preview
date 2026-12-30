@@ -74,12 +74,13 @@ The pages, the language menu in the navigation bar, the `hreflang` links, and `s
 
 ### Lokalise sync
 
-Two workflows keep the files in step with a Lokalise project. Both do nothing until the repository is configured.
+Three workflows keep the files in step with a Lokalise project. They do nothing until the repository is configured.
 
 | Workflow            | When                                  | What                                                    |
 | :------------------ | :------------------------------------ | :------------------------------------------------------ |
 | `lokalise-push.yml` | `en.json` changes on `main`           | Uploads the English source text to Lokalise             |
 | `lokalise-pull.yml` | Mondays, or run by hand               | Opens a pull request with the translations from Lokalise |
+| `lokalise-send-translations.yml` | Another language file changes on `main` | Sends the changed texts to Lokalise, so the next pull keeps them |
 
 The Lokalise project is "Markdown Preview Website". Its ID is in the repository variable `LOKALISE_PROJECT_ID`. Each language in the project has the same code as its file name (`zh_TW` for `zh_TW.json`).
 
