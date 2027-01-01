@@ -79,6 +79,17 @@ install_app() {
         *":$HOME/.local/bin:"*) ;;
         *) echo "To run it in a terminal, add ~/.local/bin to your PATH, or use $command" ;;
     esac
+
+    if command -v pacman >/dev/null 2>&1; then
+        package="$(printf '%s' "$list" | grep -o "${url%/*}/[^\"]*-$machine\.pkg\.tar\.zst" | head -n 1)" || true
+        if [ -n "$package" ]; then
+            echo
+            echo "This copy brings its own Qt. The pacman package is smaller and uses the Qt of your system. To change to it:"
+            echo "  curl -f https://markdownpreview.app/install.sh | sh -s -- --uninstall"
+            echo "  curl -fLO $package"
+            echo "  sudo pacman -U ./${package##*/}"
+        fi
+    fi
 }
 
 main() {
