@@ -110,6 +110,7 @@
     "notes": "Release notes",
     "beta": "Beta",
     "linuxNote": "For recent versions of Ubuntu, Debian, Fedora, Arch, and other distributions. It is a beta, so expect rough edges and <link>report what does not work</link>.",
+    "rexNote": "A plugin for <link>Rex</link> that shows Markdown files in a pane. It needs macOS 15 or later and Rex Server 1.1, which is a preview version now.",
     "copy": "Copy",
     "copied": "Copied",
     "otherWays": "Other ways to install"
