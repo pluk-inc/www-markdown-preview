@@ -9,6 +9,8 @@ import {
   RELEASES_API_URL,
   RELEASES_URL,
   REPO_URL,
+  REX_PLUGIN_URL,
+  REX_URL,
   SITE,
 } from "../../consts";
 import {
@@ -57,6 +59,14 @@ const home = localePath(locale);
           </div>
           <div class="command command--main"><code dir="ltr">{`curl -f ${SITE}/install.sh | sh`}</code><button type="button" class="copy" data-copy="linux">{t("downloadPage.copy")}</button></div>
           <p class="note" dir="auto"><Fragment set:html={rich("downloadPage.linuxNote", { linkHref: ISSUES_URL })} /> <a href={`${REPO_URL}#linux-beta`} class="link">{t("downloadPage.otherWays")} <span aria-hidden="true">›</span></a></p>
+        </section>
+
+        <section class="system" id="rex">
+          <div class="system-head">
+            <h2>Rex <span class="beta">{t("downloadPage.beta")}</span></h2>
+          </div>
+          <div class="command"><code dir="ltr">{`curl -fL ${SITE}/rex.sh | sh`}</code><button type="button" class="copy" data-copy="rex">{t("downloadPage.copy")}</button></div>
+          <p class="note" dir="auto"><Fragment set:html={rich("downloadPage.rexNote", { linkHref: REX_URL })} /> <a href={REX_PLUGIN_URL} class="link">{t("downloadPage.otherWays")} <span aria-hidden="true">›</span></a></p>
         </section>
       </div>
     </div>

@@ -8,6 +8,9 @@ export const RELEASES_API_URL =
   "https://api.github.com/repos/pluk-inc/markdown-preview/releases?per_page=30";
 export const LINUX_CHANGELOG_URL = `${REPO_URL}/blob/main/linux/CHANGELOG.md`;
 
+export const REX_URL = "https://www.superlogical.com/rex";
+export const REX_PLUGIN_URL = `${REPO_URL}/tree/main/plugins/rex`;
+
 export const ISSUES_URL = `${REPO_URL}/issues`;
 export const SPONSOR_URL = "https://buymeacoffee.com/pluk";
 

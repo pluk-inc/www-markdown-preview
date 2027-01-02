@@ -12,5 +12,6 @@ The website at markdownpreview.app is the landing page and download portal for M
 - [Source repository](https://github.com/pluk-inc/markdown-preview)
 - [Latest release (DMG download)](https://github.com/pluk-inc/markdown-preview/releases/latest/download/Markdown-Preview.dmg)
 - [Download page: macOS, and Linux in beta](https://markdownpreview.app/download)
+- [Plugin for the Rex terminal: Markdown files in a pane, macOS](https://github.com/pluk-inc/markdown-preview/tree/main/plugins/rex)
 - [All releases](https://github.com/pluk-inc/markdown-preview/releases)
 - [License (MIT)](https://github.com/pluk-inc/markdown-preview/blob/main/LICENSE)
